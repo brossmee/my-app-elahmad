@@ -1,0 +1,497 @@
+.class public final Lcom/facebook/ads/redexgen/X/Yn;
+.super Lcom/facebook/ads/redexgen/X/0p;
+
+
+# static fields
+.field public static A03:[B
+
+
+# instance fields
+.field public A00:Landroid/view/View;
+
+.field public final A01:Lcom/facebook/ads/redexgen/X/5D;
+
+.field public final A02:Lcom/facebook/ads/redexgen/X/Dz;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 0
+
+    invoke-static {}, Lcom/facebook/ads/redexgen/X/Yn;->A03()V
+
+    return-void
+.end method
+
+.method public constructor <init>(Lcom/facebook/ads/redexgen/X/5D;)V
+    .locals 1
+
+    invoke-direct {p0}, Lcom/facebook/ads/redexgen/X/0p;-><init>()V
+
+    invoke-virtual {p1}, Lcom/facebook/ads/redexgen/X/5D;->A09()Lcom/facebook/ads/redexgen/X/Dz;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/facebook/ads/redexgen/X/Yn;->A02:Lcom/facebook/ads/redexgen/X/Dz;
+
+    iput-object p1, p0, Lcom/facebook/ads/redexgen/X/Yn;->A01:Lcom/facebook/ads/redexgen/X/5D;
+
+    return-void
+.end method
+
+.method public static synthetic A00(Lcom/facebook/ads/redexgen/X/Yn;)Landroid/view/View;
+    .locals 0
+
+    iget-object p0, p0, Lcom/facebook/ads/redexgen/X/Yn;->A00:Landroid/view/View;
+
+    return-object p0
+.end method
+
+.method public static synthetic A01(Lcom/facebook/ads/redexgen/X/Yn;)Lcom/facebook/ads/redexgen/X/5D;
+    .locals 0
+
+    iget-object p0, p0, Lcom/facebook/ads/redexgen/X/Yn;->A01:Lcom/facebook/ads/redexgen/X/5D;
+
+    return-object p0
+.end method
+
+.method public static A02(III)Ljava/lang/String;
+    .locals 2
+
+    sget-object v1, Lcom/facebook/ads/redexgen/X/Yn;->A03:[B
+
+    add-int v0, p0, p1
+
+    invoke-static {v1, p0, v0}, Ljava/util/Arrays;->copyOfRange([BII)[B
+
+    move-result-object p0
+
+    const/4 v1, 0x0
+
+    :goto_0
+    array-length v0, p0
+
+    if-ge v1, v0, :cond_0
+
+    aget-byte v0, p0, v1
+
+    sub-int/2addr v0, p2
+
+    add-int/lit8 v0, v0, -0x35
+
+    int-to-byte v0, v0
+
+    aput-byte v0, p0, v1
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    new-instance v0, Ljava/lang/String;
+
+    invoke-direct {v0, p0}, Ljava/lang/String;-><init>([B)V
+
+    return-object v0
+.end method
+
+.method public static A03()V
+    .locals 1
+
+    const/16 v0, 0x1a
+
+    new-array v0, v0, [B
+
+    fill-array-data v0, :array_0
+
+    sput-object v0, Lcom/facebook/ads/redexgen/X/Yn;->A03:[B
+
+    return-void
+
+    :array_0
+    .array-data 1
+        -0x17t
+        0x7t
+        0x14t
+        0x14t
+        0x15t
+        0x1at
+        -0x3at
+        0x16t
+        0x18t
+        0xbt
+        0x19t
+        0xbt
+        0x14t
+        0x1at
+        -0x3at
+        0x14t
+        0x1bt
+        0x12t
+        0x12t
+        -0x3at
+        0x7t
+        0xat
+        -0x4t
+        0xft
+        0xbt
+        0x1dt
+    .end array-data
+.end method
+
+
+# virtual methods
+.method public final A0C()V
+    .locals 1
+
+    iget-object v0, p0, Lcom/facebook/ads/redexgen/X/Yn;->A02:Lcom/facebook/ads/redexgen/X/Dz;
+
+    invoke-virtual {v0}, Lcom/facebook/ads/redexgen/X/Dz;->A0J()Lcom/facebook/ads/redexgen/X/b3;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Lcom/facebook/ads/redexgen/X/b3;->A3k()V
+
+    new-instance v0, Lcom/facebook/ads/redexgen/X/Yp;
+
+    invoke-direct {v0, p0}, Lcom/facebook/ads/redexgen/X/Yp;-><init>(Lcom/facebook/ads/redexgen/X/Yn;)V
+
+    invoke-static {v0}, Lcom/facebook/ads/redexgen/X/Jz;->A00(Lcom/facebook/ads/redexgen/X/Jv;)V
+
+    return-void
+.end method
+
+.method public final A0D()V
+    .locals 1
+
+    iget-object v0, p0, Lcom/facebook/ads/redexgen/X/Yn;->A02:Lcom/facebook/ads/redexgen/X/Dz;
+
+    invoke-virtual {v0}, Lcom/facebook/ads/redexgen/X/Dz;->A0J()Lcom/facebook/ads/redexgen/X/b3;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Lcom/facebook/ads/redexgen/X/b3;->A3n()V
+
+    new-instance v0, Lcom/facebook/ads/redexgen/X/Yo;
+
+    invoke-direct {v0, p0}, Lcom/facebook/ads/redexgen/X/Yo;-><init>(Lcom/facebook/ads/redexgen/X/Yn;)V
+
+    invoke-static {v0}, Lcom/facebook/ads/redexgen/X/Jz;->A00(Lcom/facebook/ads/redexgen/X/Jv;)V
+
+    return-void
+.end method
+
+.method public final A0E(Landroid/view/View;)V
+    .locals 3
+
+    if-eqz p1, :cond_5
+
+    iget-object v0, p0, Lcom/facebook/ads/redexgen/X/Yn;->A02:Lcom/facebook/ads/redexgen/X/Dz;
+
+    invoke-virtual {v0}, Lcom/facebook/ads/redexgen/X/Dz;->A0J()Lcom/facebook/ads/redexgen/X/b3;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Lcom/facebook/ads/redexgen/X/b3;->A3m()V
+
+    iput-object p1, p0, Lcom/facebook/ads/redexgen/X/Yn;->A00:Landroid/view/View;
+
+    iget-object v0, p0, Lcom/facebook/ads/redexgen/X/Yn;->A01:Lcom/facebook/ads/redexgen/X/5D;
+
+    invoke-virtual {v0}, Lcom/facebook/ads/redexgen/X/5D;->A07()Lcom/facebook/ads/AdView;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/facebook/ads/AdView;->removeAllViews()V
+
+    iget-object v0, p0, Lcom/facebook/ads/redexgen/X/Yn;->A01:Lcom/facebook/ads/redexgen/X/5D;
+
+    invoke-virtual {v0}, Lcom/facebook/ads/redexgen/X/5D;->A07()Lcom/facebook/ads/AdView;
+
+    move-result-object v1
+
+    iget-object v0, p0, Lcom/facebook/ads/redexgen/X/Yn;->A00:Landroid/view/View;
+
+    invoke-virtual {v1, v0}, Lcom/facebook/ads/AdView;->addView(Landroid/view/View;)V
+
+    iget-object v0, p0, Lcom/facebook/ads/redexgen/X/Yn;->A00:Landroid/view/View;
+
+    instance-of v0, v0, Lcom/facebook/ads/redexgen/X/TA;
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, Lcom/facebook/ads/redexgen/X/Yn;->A01:Lcom/facebook/ads/redexgen/X/5D;
+
+    invoke-virtual {v0}, Lcom/facebook/ads/redexgen/X/5D;->A05()Landroid/util/DisplayMetrics;
+
+    move-result-object v2
+
+    iget-object v1, p0, Lcom/facebook/ads/redexgen/X/Yn;->A00:Landroid/view/View;
+
+    iget-object v0, p0, Lcom/facebook/ads/redexgen/X/Yn;->A01:Lcom/facebook/ads/redexgen/X/5D;
+
+    invoke-virtual {v0}, Lcom/facebook/ads/redexgen/X/5D;->A0A()Lcom/facebook/ads/redexgen/X/JJ;
+
+    move-result-object v0
+
+    invoke-static {v2, v1, v0}, Lcom/facebook/ads/redexgen/X/JN;->A01(Landroid/util/DisplayMetrics;Landroid/view/View;Lcom/facebook/ads/redexgen/X/JJ;)V
+
+    :cond_0
+    iget-object v0, p0, Lcom/facebook/ads/redexgen/X/Yn;->A01:Lcom/facebook/ads/redexgen/X/5D;
+
+    invoke-virtual {v0}, Lcom/facebook/ads/redexgen/X/5D;->A08()Lcom/facebook/ads/redexgen/X/Ex;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {v0}, Lcom/facebook/ads/redexgen/X/a9;->A0H()V
+
+    :cond_1
+    new-instance v0, Lcom/facebook/ads/redexgen/X/Yq;
+
+    invoke-direct {v0, p0}, Lcom/facebook/ads/redexgen/X/Yq;-><init>(Lcom/facebook/ads/redexgen/X/Yn;)V
+
+    invoke-static {v0}, Lcom/facebook/ads/redexgen/X/Jz;->A00(Lcom/facebook/ads/redexgen/X/Jv;)V
+
+    iget-object v2, p0, Lcom/facebook/ads/redexgen/X/Yn;->A01:Lcom/facebook/ads/redexgen/X/5D;
+
+    invoke-virtual {v2}, Lcom/facebook/ads/redexgen/X/5D;->A07()Lcom/facebook/ads/AdView;
+
+    move-result-object v1
+
+    iget-object v0, p0, Lcom/facebook/ads/redexgen/X/Yn;->A00:Landroid/view/View;
+
+    invoke-virtual {v2, v1, v0}, Lcom/facebook/ads/redexgen/X/5D;->A0B(Landroid/widget/RelativeLayout;Landroid/view/View;)V
+
+    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v0, 0x12
+
+    if-lt v1, v0, :cond_4
+
+    iget-object v0, p0, Lcom/facebook/ads/redexgen/X/Yn;->A01:Lcom/facebook/ads/redexgen/X/5D;
+
+    invoke-virtual {v0}, Lcom/facebook/ads/redexgen/X/5D;->A07()Lcom/facebook/ads/AdView;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/facebook/ads/AdView;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lcom/facebook/ads/redexgen/X/IP;->A12(Landroid/content/Context;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_4
+
+    new-instance v2, Lcom/facebook/ads/redexgen/X/NJ;
+
+    invoke-direct {v2}, Lcom/facebook/ads/redexgen/X/NJ;-><init>()V
+
+    iget-object v0, p0, Lcom/facebook/ads/redexgen/X/Yn;->A01:Lcom/facebook/ads/redexgen/X/5D;
+
+    invoke-virtual {v0, v2}, Lcom/facebook/ads/redexgen/X/5D;->A0D(Lcom/facebook/ads/redexgen/X/NJ;)V
+
+    iget-object v0, p0, Lcom/facebook/ads/redexgen/X/Yn;->A01:Lcom/facebook/ads/redexgen/X/5D;
+
+    invoke-virtual {v0}, Lcom/facebook/ads/redexgen/X/5D;->getPlacementId()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v2, v0}, Lcom/facebook/ads/redexgen/X/NJ;->A0C(Ljava/lang/String;)V
+
+    iget-object v0, p0, Lcom/facebook/ads/redexgen/X/Yn;->A01:Lcom/facebook/ads/redexgen/X/5D;
+
+    invoke-virtual {v0}, Lcom/facebook/ads/redexgen/X/5D;->A07()Lcom/facebook/ads/AdView;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/facebook/ads/AdView;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v2, v0}, Lcom/facebook/ads/redexgen/X/NJ;->A0B(Ljava/lang/String;)V
+
+    iget-object v0, p0, Lcom/facebook/ads/redexgen/X/Yn;->A01:Lcom/facebook/ads/redexgen/X/5D;
+
+    invoke-virtual {v0}, Lcom/facebook/ads/redexgen/X/5D;->A08()Lcom/facebook/ads/redexgen/X/Ex;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_2
+
+    iget-object v0, p0, Lcom/facebook/ads/redexgen/X/Yn;->A01:Lcom/facebook/ads/redexgen/X/5D;
+
+    invoke-virtual {v0}, Lcom/facebook/ads/redexgen/X/5D;->A08()Lcom/facebook/ads/redexgen/X/Ex;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/facebook/ads/redexgen/X/a9;->A0G()Lcom/facebook/ads/redexgen/X/8G;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_2
+
+    iget-object v0, p0, Lcom/facebook/ads/redexgen/X/Yn;->A01:Lcom/facebook/ads/redexgen/X/5D;
+
+    invoke-virtual {v0}, Lcom/facebook/ads/redexgen/X/5D;->A08()Lcom/facebook/ads/redexgen/X/Ex;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/facebook/ads/redexgen/X/a9;->A0G()Lcom/facebook/ads/redexgen/X/8G;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/facebook/ads/redexgen/X/8G;->A0C()J
+
+    move-result-wide v0
+
+    invoke-virtual {v2, v0, v1}, Lcom/facebook/ads/redexgen/X/NJ;->A09(J)V
+
+    :cond_2
+    iget-object v1, p0, Lcom/facebook/ads/redexgen/X/Yn;->A00:Landroid/view/View;
+
+    instance-of v0, v1, Lcom/facebook/ads/redexgen/X/TA;
+
+    if-eqz v0, :cond_3
+
+    check-cast v1, Lcom/facebook/ads/redexgen/X/TA;
+
+    invoke-virtual {v1}, Lcom/facebook/ads/redexgen/X/TA;->getViewabilityChecker()Lcom/facebook/ads/redexgen/X/Qb;
+
+    move-result-object v0
+
+    invoke-virtual {v2, v0}, Lcom/facebook/ads/redexgen/X/NJ;->A0A(Lcom/facebook/ads/redexgen/X/Qb;)V
+
+    :cond_3
+    iget-object v1, p0, Lcom/facebook/ads/redexgen/X/Yn;->A00:Landroid/view/View;
+
+    new-instance v0, Lcom/facebook/ads/redexgen/X/5N;
+
+    invoke-direct {v0, p0, v2}, Lcom/facebook/ads/redexgen/X/5N;-><init>(Lcom/facebook/ads/redexgen/X/Yn;Lcom/facebook/ads/redexgen/X/NJ;)V
+
+    invoke-virtual {v1, v0}, Landroid/view/View;->setOnLongClickListener(Landroid/view/View$OnLongClickListener;)V
+
+    iget-object v0, p0, Lcom/facebook/ads/redexgen/X/Yn;->A00:Landroid/view/View;
+
+    invoke-virtual {v0}, Landroid/view/View;->getOverlay()Landroid/view/ViewOverlay;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v2}, Landroid/view/ViewOverlay;->add(Landroid/graphics/drawable/Drawable;)V
+
+    :cond_4
+    return-void
+
+    :cond_5
+    const/4 v2, 0x0
+
+    const/16 v1, 0x1a
+
+    const/16 v0, 0x71
+
+    invoke-static {v2, v1, v0}, Lcom/facebook/ads/redexgen/X/Yn;->A02(III)Ljava/lang/String;
+
+    move-result-object v1
+
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final A0F(Lcom/facebook/ads/redexgen/X/0o;)V
+    .locals 2
+
+    iget-object v0, p0, Lcom/facebook/ads/redexgen/X/Yn;->A02:Lcom/facebook/ads/redexgen/X/Dz;
+
+    invoke-virtual {v0}, Lcom/facebook/ads/redexgen/X/Dz;->A0J()Lcom/facebook/ads/redexgen/X/b3;
+
+    move-result-object v1
+
+    iget-object v0, p0, Lcom/facebook/ads/redexgen/X/Yn;->A01:Lcom/facebook/ads/redexgen/X/5D;
+
+    invoke-virtual {v0}, Lcom/facebook/ads/redexgen/X/5D;->A08()Lcom/facebook/ads/redexgen/X/Ex;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1
+
+    const v0, 0x1
+
+    :goto_0
+    invoke-interface {v1, v0}, Lcom/facebook/ads/redexgen/X/b3;->A3l(Z)V
+
+    iget-object v0, p0, Lcom/facebook/ads/redexgen/X/Yn;->A01:Lcom/facebook/ads/redexgen/X/5D;
+
+    invoke-virtual {v0}, Lcom/facebook/ads/redexgen/X/5D;->A08()Lcom/facebook/ads/redexgen/X/Ex;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, Lcom/facebook/ads/redexgen/X/Yn;->A01:Lcom/facebook/ads/redexgen/X/5D;
+
+    invoke-virtual {v0}, Lcom/facebook/ads/redexgen/X/5D;->A08()Lcom/facebook/ads/redexgen/X/Ex;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/facebook/ads/redexgen/X/a9;->A0I()V
+
+    :cond_0
+    return-void
+
+    :cond_1
+    const/4 v0, 0x0
+
+    goto :goto_0
+.end method
+
+.method public final A0G(Lcom/facebook/ads/redexgen/X/JG;)V
+    .locals 5
+
+    iget-object v0, p0, Lcom/facebook/ads/redexgen/X/Yn;->A02:Lcom/facebook/ads/redexgen/X/Dz;
+
+    invoke-virtual {v0}, Lcom/facebook/ads/redexgen/X/Dz;->A0J()Lcom/facebook/ads/redexgen/X/b3;
+
+    move-result-object v4
+
+    iget-object v0, p0, Lcom/facebook/ads/redexgen/X/Yn;->A01:Lcom/facebook/ads/redexgen/X/5D;
+
+    invoke-virtual {v0}, Lcom/facebook/ads/redexgen/X/5D;->A04()J
+
+    move-result-wide v0
+
+    invoke-static {v0, v1}, Lcom/facebook/ads/redexgen/X/LM;->A01(J)J
+
+    move-result-wide v2
+
+    invoke-virtual {p1}, Lcom/facebook/ads/redexgen/X/JG;->A03()Lcom/facebook/ads/internal/protocol/AdErrorType;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/facebook/ads/internal/protocol/AdErrorType;->getErrorCode()I
+
+    move-result v1
+
+    invoke-virtual {p1}, Lcom/facebook/ads/redexgen/X/JG;->A04()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-interface {v4, v2, v3, v1, v0}, Lcom/facebook/ads/redexgen/X/0S;->A2i(JILjava/lang/String;)V
+
+    new-instance v0, Lcom/facebook/ads/redexgen/X/Yr;
+
+    invoke-direct {v0, p0, p1}, Lcom/facebook/ads/redexgen/X/Yr;-><init>(Lcom/facebook/ads/redexgen/X/Yn;Lcom/facebook/ads/redexgen/X/JG;)V
+
+    invoke-static {v0}, Lcom/facebook/ads/redexgen/X/Jz;->A00(Lcom/facebook/ads/redexgen/X/Jv;)V
+
+    return-void
+.end method

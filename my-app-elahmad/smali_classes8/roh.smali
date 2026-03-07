@@ -1,0 +1,57 @@
+.class public final synthetic Lroh;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Landroid/content/DialogInterface$OnClickListener;
+
+
+# instance fields
+.field public final synthetic a:Lroj;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lroj;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lroh;->a:Lroj;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onClick(Landroid/content/DialogInterface;I)V
+    .locals 0
+
+    iget-object p0, p0, Lroh;->a:Lroj;
+
+    iget-object p0, p0, Lroc;->ag:Lrqj;
+
+    iget-object p1, p0, Lrqj;->l:Lrmq;
+
+    new-instance p2, Lrni;
+
+    invoke-direct {p2}, Lrni;-><init>()V
+
+    check-cast p1, Lrno;
+
+    invoke-virtual {p1, p2}, Lrno;->c(Lalhv;)Ldmgz;
+
+    move-result-object p1
+
+    new-instance p2, Lrpt;
+
+    invoke-direct {p2, p0}, Lrpt;-><init>(Lrqj;)V
+
+    invoke-virtual {p1, p2}, Ldmgz;->b(Ldmgt;)Ldmgz;
+
+    new-instance p2, Lrpu;
+
+    invoke-direct {p2, p0}, Lrpu;-><init>(Lrqj;)V
+
+    invoke-virtual {p1, p2}, Ldmgz;->z(Ldmgq;)V
+
+    return-void
+.end method

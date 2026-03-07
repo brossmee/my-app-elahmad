@@ -1,0 +1,27 @@
+.class public final synthetic Lcwx;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lcxa;
+
+
+# direct methods
+.method public synthetic constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Lcxh;)Lcwv;
+    .locals 0
+
+    invoke-static {p1}, Lcxa$a;->a(Lcxh;)Lcwv;
+
+    move-result-object p0
+
+    return-object p0
+.end method

@@ -1,0 +1,88 @@
+.class public final Lcom/facebook/ads/redexgen/X/XJ;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lcom/facebook/ads/redexgen/X/AU;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/facebook/ads/redexgen/X/1B;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x11
+    name = "AudioSinkListener"
+.end annotation
+
+
+# instance fields
+.field public final synthetic A00:Lcom/facebook/ads/redexgen/X/1B;
+
+
+# direct methods
+.method public constructor <init>(Lcom/facebook/ads/redexgen/X/1B;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/facebook/ads/redexgen/X/XJ;->A00:Lcom/facebook/ads/redexgen/X/1B;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lcom/facebook/ads/redexgen/X/1B;Lcom/facebook/ads/redexgen/X/Ak;)V
+    .locals 0
+
+    invoke-direct {p0, p1}, Lcom/facebook/ads/redexgen/X/XJ;-><init>(Lcom/facebook/ads/redexgen/X/1B;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final AAd(I)V
+    .locals 1
+
+    iget-object v0, p0, Lcom/facebook/ads/redexgen/X/XJ;->A00:Lcom/facebook/ads/redexgen/X/1B;
+
+    invoke-static {v0}, Lcom/facebook/ads/redexgen/X/1B;->A03(Lcom/facebook/ads/redexgen/X/1B;)Lcom/facebook/ads/redexgen/X/AQ;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p1}, Lcom/facebook/ads/redexgen/X/AQ;->A01(I)V
+
+    return-void
+.end method
+
+.method public final ACT()V
+    .locals 2
+
+    iget-object v1, p0, Lcom/facebook/ads/redexgen/X/XJ;->A00:Lcom/facebook/ads/redexgen/X/1B;
+
+    const v0, 0x1
+
+    invoke-static {v1, v0}, Lcom/facebook/ads/redexgen/X/1B;->A07(Lcom/facebook/ads/redexgen/X/1B;Z)Z
+
+    return-void
+.end method
+
+.method public final ADH(IJJ)V
+    .locals 6
+
+    iget-object v0, p0, Lcom/facebook/ads/redexgen/X/XJ;->A00:Lcom/facebook/ads/redexgen/X/1B;
+
+    invoke-static {v0}, Lcom/facebook/ads/redexgen/X/1B;->A03(Lcom/facebook/ads/redexgen/X/1B;)Lcom/facebook/ads/redexgen/X/AQ;
+
+    move-result-object v0
+
+    move v1, p1
+
+    move-wide v2, p2
+
+    move-wide v4, p4
+
+    invoke-virtual/range {v0 .. v5}, Lcom/facebook/ads/redexgen/X/AQ;->A02(IJJ)V
+
+    return-void
+.end method

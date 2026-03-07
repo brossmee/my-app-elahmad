@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:id="@id/channel_parent_parent" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:id="@id/card_parent" android:focusable="true" android:clickable="true" android:layout_width="@dimen/channel_item_width" android:layout_height="wrap_content" android:layout_margin="4.0dip" app:cardCornerRadius="20.0dip" app:cardElevation="5.0dip">
+        <LinearLayout android:orientation="vertical" android:id="@id/forground" android:layout_width="@dimen/channel_item_width" android:layout_height="fill_parent" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/relative_item_parent" android:padding="0.0dip" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="150.0dip" android:elevation="0.0dip">
+            <TextView android:textSize="30.0sp" android:textColor="@color/black" android:ellipsize="end" android:gravity="center" android:id="@id/logo_text" android:padding="2.0dip" android:visibility="gone" android:layout_width="@dimen/channel_item_width" android:layout_height="@dimen/channel_item_width" android:maxLines="1" />
+            <ImageView android:id="@id/item_logo" android:padding="2.0dip" android:layout_width="@dimen/channel_item_width" android:layout_height="@dimen/channel_item_width" android:src="@drawable/app_icon" android:scaleType="fitXY" android:contentDescription="@string/app_name" android:layerType="software" />
+            <LinearLayout android:gravity="center" android:id="@id/text_back" android:background="#bc000000" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <TextView android:textSize="12.0sp" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:id="@id/item_name" android:padding="2.0dip" android:layout_width="fill_parent" android:layout_height="30.0dip" android:maxLines="2" />
+            </LinearLayout>
+        </LinearLayout>
+        <com.google.android.ads.nativetemplates.TemplateView android:layout_gravity="center" android:id="@id/native_template" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="150.0dip" app:gnt_template_type="@layout/gnt_medium_template_view" />
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/native_template_text" android:background="@color/body" android:padding="3.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="AD" app:textAllCaps="true" />
+    </androidx.cardview.widget.CardView>
+</FrameLayout>

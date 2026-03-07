@@ -1,0 +1,57 @@
+.class public final synthetic Ladlj;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Ljava/util/function/Function;
+
+
+# instance fields
+.field public final synthetic a:Ladmi;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ladmi;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ladlj;->a:Ladmi;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic andThen(Ljava/util/function/Function;)Ljava/util/function/Function;
+    .locals 0
+
+    invoke-static {p0, p1}, Lj$/util/function/Function$-CC;->$default$andThen(Ljava/util/function/Function;Ljava/util/function/Function;)Ljava/util/function/Function;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    iget-object p0, p0, Ladlj;->a:Ladmi;
+
+    check-cast p1, Landroid/accounts/Account;
+
+    invoke-interface {p0, p1}, Ladmi;->b(Landroid/accounts/Account;)Ladmh;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final synthetic compose(Ljava/util/function/Function;)Ljava/util/function/Function;
+    .locals 0
+
+    invoke-static {p0, p1}, Lj$/util/function/Function$-CC;->$default$compose(Ljava/util/function/Function;Ljava/util/function/Function;)Ljava/util/function/Function;
+
+    move-result-object p0
+
+    return-object p0
+.end method

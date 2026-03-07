@@ -1,0 +1,16 @@
+.class public final Landroid/stats/devicepolicy/StringList;
+.super Ljava/lang/Object;
+
+
+# static fields
+.field public static final STRING_VALUE:J = 0x20900000001L
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

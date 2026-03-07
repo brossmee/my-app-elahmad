@@ -1,0 +1,22 @@
+.class final Lkcq;
+.super Ljava/lang/Object;
+
+
+# instance fields
+.field public final a:Ljava/lang/String;
+
+.field public final b:Lcom/android/volley/VolleyError;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Lcom/android/volley/VolleyError;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lkcq;->a:Ljava/lang/String;
+
+    iput-object p2, p0, Lkcq;->b:Lcom/android/volley/VolleyError;
+
+    return-void
+.end method

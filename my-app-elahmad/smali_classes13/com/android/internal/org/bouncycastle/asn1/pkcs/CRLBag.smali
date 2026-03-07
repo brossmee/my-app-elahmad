@@ -1,0 +1,132 @@
+.class public Lcom/android/internal/org/bouncycastle/asn1/pkcs/CRLBag;
+.super Lcom/android/internal/org/bouncycastle/asn1/ASN1Object;
+
+
+# instance fields
+.field private crlId:Lcom/android/internal/org/bouncycastle/asn1/ASN1ObjectIdentifier;
+
+.field private crlValue:Lcom/android/internal/org/bouncycastle/asn1/ASN1Encodable;
+
+
+# direct methods
+.method public constructor <init>(Lcom/android/internal/org/bouncycastle/asn1/ASN1ObjectIdentifier;Lcom/android/internal/org/bouncycastle/asn1/ASN1Encodable;)V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/android/internal/org/bouncycastle/asn1/ASN1Object;-><init>()V
+
+    iput-object p1, p0, Lcom/android/internal/org/bouncycastle/asn1/pkcs/CRLBag;->crlId:Lcom/android/internal/org/bouncycastle/asn1/ASN1ObjectIdentifier;
+
+    iput-object p2, p0, Lcom/android/internal/org/bouncycastle/asn1/pkcs/CRLBag;->crlValue:Lcom/android/internal/org/bouncycastle/asn1/ASN1Encodable;
+
+    return-void
+.end method
+
+.method private constructor <init>(Lcom/android/internal/org/bouncycastle/asn1/ASN1Sequence;)V
+    .locals 1
+
+    invoke-direct {p0}, Lcom/android/internal/org/bouncycastle/asn1/ASN1Object;-><init>()V
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p1, v0}, Lcom/android/internal/org/bouncycastle/asn1/ASN1Sequence;->getObjectAt(I)Lcom/android/internal/org/bouncycastle/asn1/ASN1Encodable;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/android/internal/org/bouncycastle/asn1/ASN1ObjectIdentifier;
+
+    iput-object v0, p0, Lcom/android/internal/org/bouncycastle/asn1/pkcs/CRLBag;->crlId:Lcom/android/internal/org/bouncycastle/asn1/ASN1ObjectIdentifier;
+
+    const/4 v0, 0x1
+
+    invoke-virtual {p1, v0}, Lcom/android/internal/org/bouncycastle/asn1/ASN1Sequence;->getObjectAt(I)Lcom/android/internal/org/bouncycastle/asn1/ASN1Encodable;
+
+    move-result-object p1
+
+    check-cast p1, Lcom/android/internal/org/bouncycastle/asn1/ASN1TaggedObject;
+
+    invoke-virtual {p1}, Lcom/android/internal/org/bouncycastle/asn1/ASN1TaggedObject;->getObject()Lcom/android/internal/org/bouncycastle/asn1/ASN1Primitive;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/android/internal/org/bouncycastle/asn1/pkcs/CRLBag;->crlValue:Lcom/android/internal/org/bouncycastle/asn1/ASN1Encodable;
+
+    return-void
+.end method
+
+.method public static getInstance(Ljava/lang/Object;)Lcom/android/internal/org/bouncycastle/asn1/pkcs/CRLBag;
+    .locals 1
+
+    instance-of v0, p0, Lcom/android/internal/org/bouncycastle/asn1/pkcs/CRLBag;
+
+    if-eqz v0, :cond_0
+
+    check-cast p0, Lcom/android/internal/org/bouncycastle/asn1/pkcs/CRLBag;
+
+    return-object p0
+
+    :cond_0
+    if-eqz p0, :cond_1
+
+    new-instance v0, Lcom/android/internal/org/bouncycastle/asn1/pkcs/CRLBag;
+
+    invoke-static {p0}, Lcom/android/internal/org/bouncycastle/asn1/ASN1Sequence;->getInstance(Ljava/lang/Object;)Lcom/android/internal/org/bouncycastle/asn1/ASN1Sequence;
+
+    move-result-object p0
+
+    invoke-direct {v0, p0}, Lcom/android/internal/org/bouncycastle/asn1/pkcs/CRLBag;-><init>(Lcom/android/internal/org/bouncycastle/asn1/ASN1Sequence;)V
+
+    return-object v0
+
+    :cond_1
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public getCrlId()Lcom/android/internal/org/bouncycastle/asn1/ASN1ObjectIdentifier;
+    .locals 1
+
+    iget-object v0, p0, Lcom/android/internal/org/bouncycastle/asn1/pkcs/CRLBag;->crlId:Lcom/android/internal/org/bouncycastle/asn1/ASN1ObjectIdentifier;
+
+    return-object v0
+.end method
+
+.method public getCrlValue()Lcom/android/internal/org/bouncycastle/asn1/ASN1Encodable;
+    .locals 1
+
+    iget-object v0, p0, Lcom/android/internal/org/bouncycastle/asn1/pkcs/CRLBag;->crlValue:Lcom/android/internal/org/bouncycastle/asn1/ASN1Encodable;
+
+    return-object v0
+.end method
+
+.method public toASN1Primitive()Lcom/android/internal/org/bouncycastle/asn1/ASN1Primitive;
+    .locals 4
+
+    new-instance v0, Lcom/android/internal/org/bouncycastle/asn1/ASN1EncodableVector;
+
+    const/4 v1, 0x2
+
+    invoke-direct {v0, v1}, Lcom/android/internal/org/bouncycastle/asn1/ASN1EncodableVector;-><init>(I)V
+
+    iget-object v1, p0, Lcom/android/internal/org/bouncycastle/asn1/pkcs/CRLBag;->crlId:Lcom/android/internal/org/bouncycastle/asn1/ASN1ObjectIdentifier;
+
+    invoke-virtual {v0, v1}, Lcom/android/internal/org/bouncycastle/asn1/ASN1EncodableVector;->add(Lcom/android/internal/org/bouncycastle/asn1/ASN1Encodable;)V
+
+    new-instance v1, Lcom/android/internal/org/bouncycastle/asn1/DERTaggedObject;
+
+    iget-object v2, p0, Lcom/android/internal/org/bouncycastle/asn1/pkcs/CRLBag;->crlValue:Lcom/android/internal/org/bouncycastle/asn1/ASN1Encodable;
+
+    const/4 v3, 0x0
+
+    invoke-direct {v1, v3, v2}, Lcom/android/internal/org/bouncycastle/asn1/DERTaggedObject;-><init>(ILcom/android/internal/org/bouncycastle/asn1/ASN1Encodable;)V
+
+    invoke-virtual {v0, v1}, Lcom/android/internal/org/bouncycastle/asn1/ASN1EncodableVector;->add(Lcom/android/internal/org/bouncycastle/asn1/ASN1Encodable;)V
+
+    new-instance v1, Lcom/android/internal/org/bouncycastle/asn1/DERSequence;
+
+    invoke-direct {v1, v0}, Lcom/android/internal/org/bouncycastle/asn1/DERSequence;-><init>(Lcom/android/internal/org/bouncycastle/asn1/ASN1EncodableVector;)V
+
+    return-object v1
+.end method

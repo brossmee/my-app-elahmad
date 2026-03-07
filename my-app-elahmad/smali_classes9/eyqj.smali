@@ -1,0 +1,87 @@
+.class final Leyqj;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Leyrn;
+
+
+# instance fields
+.field final synthetic a:Leyqk;
+
+
+# direct methods
+.method public constructor <init>(Leyqk;)V
+    .locals 0
+
+    iput-object p1, p0, Leyqj;->a:Leyqk;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Ljava/lang/String;)V
+    .locals 0
+
+    iget-object p0, p0, Leyqj;->a:Leyqk;
+
+    iget-object p0, p0, Leyqk;->c:Leyrc;
+
+    invoke-static {p1}, Leytn;->a(Ljava/lang/String;)Lcom/google/android/gms/common/api/Status;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Leyrc;->b(Lcom/google/android/gms/common/api/Status;)V
+
+    return-void
+.end method
+
+.method public final bridge synthetic b(Ljava/lang/Object;)V
+    .locals 8
+
+    check-cast p1, Leyrx;
+
+    iget-object v0, p1, Leyrx;->a:Ljava/lang/String;
+
+    invoke-static {v0}, Leysj;->a(Ljava/lang/String;)J
+
+    move-result-wide v0
+
+    new-instance v3, Lcom/google/firebase/auth/api/model/GetTokenResponse;
+
+    iget-object v2, p1, Leyrx;->b:Ljava/lang/String;
+
+    iget-object p1, p1, Leyrx;->a:Ljava/lang/String;
+
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v0
+
+    const-string v1, "Bearer"
+
+    invoke-direct {v3, v2, p1, v0, v1}, Lcom/google/firebase/auth/api/model/GetTokenResponse;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Long;Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v5
+
+    iget-object p1, p0, Leyqj;->a:Leyqk;
+
+    iget-object v2, p1, Leyqk;->d:Leyra;
+
+    iget-object p1, p0, Leyqj;->a:Leyqk;
+
+    iget-object v6, p1, Leyqk;->c:Leyrc;
+
+    const/4 v4, 0x0
+
+    move-object v7, p0
+
+    invoke-static/range {v2 .. v7}, Leyra;->g(Leyra;Lcom/google/firebase/auth/api/model/GetTokenResponse;Ljava/lang/String;Ljava/lang/Boolean;Leyrc;Leyrm;)V
+
+    return-void
+.end method

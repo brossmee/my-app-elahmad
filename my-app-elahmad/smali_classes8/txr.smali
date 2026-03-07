@@ -1,0 +1,121 @@
+.class public final Ltxr;
+.super Lambn;
+
+
+# instance fields
+.field private final a:Landroid/os/Bundle;
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;Landroid/os/Looper;Lamay;Ltxe;Lalda;Laldb;)V
+    .locals 7
+
+    const/16 v3, 0x80
+
+    move-object v0, p0
+
+    move-object v1, p1
+
+    move-object v2, p2
+
+    move-object v4, p3
+
+    move-object v5, p5
+
+    move-object v6, p6
+
+    invoke-direct/range {v0 .. v6}, Lambn;-><init>(Landroid/content/Context;Landroid/os/Looper;ILamay;Lalfc;Lalhm;)V
+
+    if-nez p4, :cond_0
+
+    new-instance p1, Landroid/os/Bundle;
+
+    invoke-direct {p1}, Landroid/os/Bundle;-><init>()V
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {p4}, Ltxe;->a()Landroid/os/Bundle;
+
+    move-result-object p1
+
+    :goto_0
+    iput-object p1, p0, Ltxr;->a:Landroid/os/Bundle;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()I
+    .locals 0
+
+    const p0, 0xbdfcb8
+
+    return p0
+.end method
+
+.method protected final synthetic b(Landroid/os/IBinder;)Landroid/os/IInterface;
+    .locals 1
+
+    if-nez p1, :cond_0
+
+    const/4 p0, 0x0
+
+    goto :goto_0
+
+    :cond_0
+    const-string p0, "com.google.android.gms.auth.api.accounttransfer.internal.IAccountTransferService"
+
+    invoke-interface {p1, p0}, Landroid/os/IBinder;->queryLocalInterface(Ljava/lang/String;)Landroid/os/IInterface;
+
+    move-result-object p0
+
+    instance-of v0, p0, Ltxy;
+
+    if-eqz v0, :cond_1
+
+    check-cast p0, Ltxy;
+
+    goto :goto_0
+
+    :cond_1
+    new-instance p0, Ltxw;
+
+    invoke-direct {p0, p1}, Ltxw;-><init>(Landroid/os/IBinder;)V
+
+    :goto_0
+    return-object p0
+.end method
+
+.method protected final c()Ljava/lang/String;
+    .locals 0
+
+    const-string p0, "com.google.android.gms.auth.api.accounttransfer.internal.IAccountTransferService"
+
+    return-object p0
+.end method
+
+.method protected final d()Ljava/lang/String;
+    .locals 0
+
+    const-string p0, "com.google.android.gms.auth.api.accounttransfer.service.START"
+
+    return-object p0
+.end method
+
+.method public final e()Z
+    .locals 0
+
+    const/4 p0, 0x1
+
+    return p0
+.end method
+
+.method protected final i()Landroid/os/Bundle;
+    .locals 0
+
+    iget-object p0, p0, Ltxr;->a:Landroid/os/Bundle;
+
+    return-object p0
+.end method

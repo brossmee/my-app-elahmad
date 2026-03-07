@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#6633393d" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.SearchView android:id="@id/dialog_search" android:layout_width="fill_parent" android:layout_height="wrap_content" app:closeIcon="@drawable/ic_close" app:queryHint="search" app:searchHintIcon="@drawable/ic_search" app:searchIcon="@drawable/ic_search" app:submitBackground="@color/head" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/list" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

@@ -1,0 +1,2 @@
+.class public final synthetic Landroid/widget/Editor$PositionListener-IA;
+.super Ljava/lang/Object;

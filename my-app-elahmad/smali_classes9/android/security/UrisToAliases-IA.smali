@@ -1,0 +1,2 @@
+.class public final synthetic Landroid/security/UrisToAliases-IA;
+.super Ljava/lang/Object;

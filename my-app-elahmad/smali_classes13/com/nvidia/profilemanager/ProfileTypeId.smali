@@ -1,0 +1,56 @@
+.class public Lcom/nvidia/profilemanager/ProfileTypeId;
+.super Ljava/lang/Object;
+
+
+# static fields
+.field public static DEFAULT:I
+
+.field public static DEV_OVERRIDE:I
+
+.field public static LAST_RESERVED_TYPE:I
+
+.field public static OEM_OVERRIDE:I
+
+.field public static OPTIMIZED:I
+
+.field public static USER:I
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    const/16 v0, 0x270f
+
+    sput v0, Lcom/nvidia/profilemanager/ProfileTypeId;->LAST_RESERVED_TYPE:I
+
+    const/4 v0, 0x0
+
+    sput v0, Lcom/nvidia/profilemanager/ProfileTypeId;->DEFAULT:I
+
+    const/4 v0, 0x1
+
+    sput v0, Lcom/nvidia/profilemanager/ProfileTypeId;->OEM_OVERRIDE:I
+
+    const/4 v0, 0x2
+
+    sput v0, Lcom/nvidia/profilemanager/ProfileTypeId;->DEV_OVERRIDE:I
+
+    const/16 v0, 0x2710
+
+    sput v0, Lcom/nvidia/profilemanager/ProfileTypeId;->USER:I
+
+    const/16 v0, 0x2711
+
+    sput v0, Lcom/nvidia/profilemanager/ProfileTypeId;->OPTIMIZED:I
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

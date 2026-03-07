@@ -1,0 +1,96 @@
+.class public final Lomk;
+.super Leyzp;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Leyzp;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final b()I
+    .locals 1
+
+    const/4 v0, 0x6
+
+    invoke-virtual {p0, v0}, Leyzp;->__offset(I)I
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {p0, v0}, Leyzp;->__vector_len(I)I
+
+    move-result p0
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final c(Lomq;I)V
+    .locals 1
+
+    const/4 v0, 0x6
+
+    invoke-virtual {p0, v0}, Leyzp;->__offset(I)I
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {p0, v0}, Leyzp;->__vector(I)I
+
+    move-result v0
+
+    mul-int/lit8 p2, p2, 0x4
+
+    add-int/2addr v0, p2
+
+    invoke-virtual {p0, v0}, Leyzp;->__indirect(I)I
+
+    move-result p2
+
+    iget-object p0, p0, Lomk;->bb:Ljava/nio/ByteBuffer;
+
+    invoke-virtual {p1, p2, p0}, Leyzp;->__reset(ILjava/nio/ByteBuffer;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method protected final keysCompare(Ljava/lang/Integer;Ljava/lang/Integer;Ljava/nio/ByteBuffer;)I
+    .locals 0
+
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+
+    move-result p0
+
+    const/4 p1, 0x4
+
+    invoke-static {p1, p0, p3}, Lomk;->__offset(IILjava/nio/ByteBuffer;)I
+
+    move-result p0
+
+    invoke-virtual {p2}, Ljava/lang/Integer;->intValue()I
+
+    move-result p2
+
+    invoke-static {p1, p2, p3}, Lomk;->__offset(IILjava/nio/ByteBuffer;)I
+
+    move-result p1
+
+    invoke-static {p0, p1, p3}, Lomk;->compareStrings(IILjava/nio/ByteBuffer;)I
+
+    move-result p0
+
+    return p0
+.end method

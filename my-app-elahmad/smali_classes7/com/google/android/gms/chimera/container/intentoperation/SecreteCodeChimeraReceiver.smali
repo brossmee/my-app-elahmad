@@ -1,0 +1,27 @@
+.class public Lcom/google/android/gms/chimera/container/intentoperation/SecreteCodeChimeraReceiver;
+.super Lairs;
+
+# interfaces
+.implements Lbavy;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 3
+
+    const-string v0, "android.provider.Telephony.SECRET_CODE"
+
+    invoke-static {v0}, Lerhs;->T(Ljava/lang/Comparable;)Lerhs;
+
+    move-result-object v0
+
+    invoke-static {}, Lairx;->d()Lairx;
+
+    move-result-object v1
+
+    const/4 v2, 0x0
+
+    invoke-direct {p0, v2, v0, v1}, Lairs;-><init>(ZLerhs;Lodm;)V
+
+    return-void
+.end method

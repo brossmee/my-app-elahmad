@@ -1,0 +1,2 @@
+.class public interface abstract Lght;
+.super Ljava/lang/Object;

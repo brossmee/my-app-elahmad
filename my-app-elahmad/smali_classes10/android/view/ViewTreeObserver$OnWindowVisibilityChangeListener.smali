@@ -1,0 +1,18 @@
+.class public interface abstract Landroid/view/ViewTreeObserver$OnWindowVisibilityChangeListener;
+.super Ljava/lang/Object;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroid/view/ViewTreeObserver;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "OnWindowVisibilityChangeListener"
+.end annotation
+
+
+# virtual methods
+.method public abstract onWindowVisibilityChanged(I)V
+.end method

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/dialog_back" android:layout_width="250.0dip" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="18.0sp" android:textColor="@color/white" android:id="@id/dialog_title" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="3.0dip" android:singleLine="true" android:autofillHints="name" />
+    <ScrollView android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="18.0sp" android:textColor="@color/white" android:gravity="top" android:id="@id/dialog_message" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:autofillHints="name" />
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout android:gravity="end|center" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <Button android:textColor="@color/white" android:id="@id/dialog_button_cancel" android:background="@android:color/transparent" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="40.0dip" android:layout_margin="4.0dip" android:text="@android:string/cancel" />
+        <Button android:textSize="14.0sp" android:textColor="@color/white" android:id="@id/dialog_button_ok" android:background="@android:color/transparent" android:focusable="true" android:layout_width="wrap_content" android:layout_height="40.0dip" android:layout_margin="4.0dip" android:text="@android:string/ok" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,90 @@
+.class final Libr;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Landroid/app/DatePickerDialog$OnDateSetListener;
+
+
+# instance fields
+.field final synthetic a:Libt;
+
+.field private final b:Landroidx/slice/SliceItem;
+
+
+# direct methods
+.method public constructor <init>(Libt;Landroidx/slice/SliceItem;)V
+    .locals 0
+
+    iput-object p1, p0, Libr;->a:Libt;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p2, p0, Libr;->b:Landroidx/slice/SliceItem;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onDateSet(Landroid/widget/DatePicker;III)V
+    .locals 2
+
+    invoke-static {}, Ljava/util/Calendar;->getInstance()Ljava/util/Calendar;
+
+    move-result-object p1
+
+    invoke-virtual {p1, p2, p3, p4}, Ljava/util/Calendar;->set(III)V
+
+    invoke-virtual {p1}, Ljava/util/Calendar;->getTime()Ljava/util/Date;
+
+    move-result-object p1
+
+    iget-object p2, p0, Libr;->b:Landroidx/slice/SliceItem;
+
+    if-eqz p2, :cond_0
+
+    :try_start_0
+    iget-object p0, p0, Libr;->a:Libt;
+
+    invoke-virtual {p0}, Libt;->getContext()Landroid/content/Context;
+
+    move-result-object p0
+
+    new-instance p3, Landroid/content/Intent;
+
+    invoke-direct {p3}, Landroid/content/Intent;-><init>()V
+
+    const/high16 p4, 0x10000000
+
+    invoke-virtual {p3, p4}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+
+    move-result-object p3
+
+    const-string p4, "android.app.slice.extra.RANGE_VALUE"
+
+    invoke-virtual {p1}, Ljava/util/Date;->getTime()J
+
+    move-result-wide v0
+
+    invoke-virtual {p3, p4, v0, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;J)Landroid/content/Intent;
+
+    move-result-object p1
+
+    invoke-virtual {p2, p0, p1}, Landroidx/slice/SliceItem;->j(Landroid/content/Context;Landroid/content/Intent;)Z
+    :try_end_0
+    .catch Landroid/app/PendingIntent$CanceledException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-void
+
+    :catch_0
+    move-exception p0
+
+    const-string p1, "RowView"
+
+    const-string p2, "PendingIntent for slice cannot be sent"
+
+    invoke-static {p1, p2, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    :cond_0
+    return-void
+.end method

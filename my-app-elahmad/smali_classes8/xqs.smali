@@ -1,0 +1,147 @@
+.class final Lxqs;
+.super Lggej;
+
+# interfaces
+.implements Lggfn;
+
+
+# instance fields
+.field a:I
+
+.field final synthetic b:Lxqt;
+
+
+# direct methods
+.method public constructor <init>(Lxqt;Lggdk;)V
+    .locals 0
+
+    iput-object p1, p0, Lxqs;->b:Lxqt;
+
+    const/4 p1, 0x2
+
+    invoke-direct {p0, p1, p2}, Lggej;-><init>(ILggdk;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final bridge synthetic a(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    check-cast p1, Lggmx;
+
+    check-cast p2, Lggdk;
+
+    invoke-virtual {p0, p1, p2}, Lggec;->c(Ljava/lang/Object;Lggdk;)Lggdk;
+
+    move-result-object p0
+
+    sget-object p1, Lggau;->a:Lggau;
+
+    check-cast p0, Lxqs;
+
+    invoke-virtual {p0, p1}, Lxqs;->b(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final b(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 3
+
+    sget-object v0, Lggdw;->a:Lggdw;
+
+    iget v1, p0, Lxqs;->a:I
+
+    if-eqz v1, :cond_0
+
+    :try_start_0
+    invoke-static {p1}, Lggal;->b(Ljava/lang/Object;)V
+    :try_end_0
+    .catch Lxpy; {:try_start_0 .. :try_end_0} :catch_0
+
+    goto :goto_0
+
+    :catch_0
+    move-exception p1
+
+    goto :goto_1
+
+    :cond_0
+    invoke-static {p1}, Lggal;->b(Ljava/lang/Object;)V
+
+    :try_start_1
+    iget-object p1, p0, Lxqs;->b:Lxqt;
+
+    iget-object v1, p1, Lxqt;->c:Lxqc;
+
+    iget-object p1, p1, Lxqt;->d:Lcom/google/android/gms/auth/blockstore/restorecredential/GetRestoreCredentialRequest;
+
+    const/4 v2, 0x1
+
+    iput v2, p0, Lxqs;->a:I
+
+    invoke-virtual {v1, p1, p0}, Lxqc;->c(Lcom/google/android/gms/auth/blockstore/restorecredential/GetRestoreCredentialRequest;Lggdk;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    if-ne p1, v0, :cond_1
+
+    return-object v0
+
+    :cond_1
+    :goto_0
+    check-cast p1, Lcom/google/android/gms/auth/blockstore/restorecredential/GetRestoreCredentialResponse;
+
+    iget-object v0, p0, Lxqs;->b:Lxqt;
+
+    iget-object v0, v0, Lxqt;->e:Lxqg;
+
+    sget-object v1, Lcom/google/android/gms/common/api/Status;->b:Lcom/google/android/gms/common/api/Status;
+
+    invoke-virtual {v0, v1, p1}, Lxqg;->a(Lcom/google/android/gms/common/api/Status;Lcom/google/android/gms/auth/blockstore/restorecredential/GetRestoreCredentialResponse;)V
+    :try_end_1
+    .catch Lxpy; {:try_start_1 .. :try_end_1} :catch_0
+
+    goto :goto_2
+
+    :goto_1
+    sget-object v0, Lxqt;->a:Lamuu;
+
+    invoke-virtual {v0}, Lerrs;->i()Lersq;
+
+    move-result-object v0
+
+    const-string v1, "Exception during get restore credential."
+
+    invoke-static {v0, v1, p1}, La;->ae(Lersq;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    iget-object p0, p0, Lxqs;->b:Lxqt;
+
+    iget-object p0, p0, Lxqt;->e:Lxqg;
+
+    iget-object p1, p1, Lxpy;->a:Lcom/google/android/gms/common/api/Status;
+
+    sget-object v0, Lxqt;->b:Lcom/google/android/gms/auth/blockstore/restorecredential/GetRestoreCredentialResponse;
+
+    invoke-virtual {p0, p1, v0}, Lxqg;->a(Lcom/google/android/gms/common/api/Status;Lcom/google/android/gms/auth/blockstore/restorecredential/GetRestoreCredentialResponse;)V
+
+    :goto_2
+    sget-object p0, Lggau;->a:Lggau;
+
+    return-object p0
+.end method
+
+.method public final c(Ljava/lang/Object;Lggdk;)Lggdk;
+    .locals 0
+
+    new-instance p1, Lxqs;
+
+    iget-object p0, p0, Lxqs;->b:Lxqt;
+
+    invoke-direct {p1, p0, p2}, Lxqs;-><init>(Lxqt;Lggdk;)V
+
+    return-object p1
+.end method

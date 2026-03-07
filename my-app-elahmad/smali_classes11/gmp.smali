@@ -1,0 +1,36 @@
+.class final Lgmp;
+.super Lgmx;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Lgmx;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic a(Ljava/lang/Object;)F
+    .locals 0
+
+    check-cast p1, Landroid/view/View;
+
+    invoke-virtual {p1}, Landroid/view/View;->getScaleX()F
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final synthetic b(Ljava/lang/Object;F)V
+    .locals 0
+
+    check-cast p1, Landroid/view/View;
+
+    invoke-virtual {p1, p2}, Landroid/view/View;->setScaleX(F)V
+
+    return-void
+.end method

@@ -1,0 +1,16 @@
+.class public final Landroid/util/quota/CategoryProto;
+.super Ljava/lang/Object;
+
+
+# static fields
+.field public static final NAME:J = 0x10900000001L
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

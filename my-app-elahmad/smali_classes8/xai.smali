@@ -1,0 +1,59 @@
+.class public final Lxai;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
+
+
+# instance fields
+.field final synthetic a:Lcom/google/android/gms/auth/api/phone/ui/BrowserConsentChimeraActivity;
+
+
+# direct methods
+.method public constructor <init>(Lcom/google/android/gms/auth/api/phone/ui/BrowserConsentChimeraActivity;)V
+    .locals 0
+
+    iput-object p1, p0, Lxai;->a:Lcom/google/android/gms/auth/api/phone/ui/BrowserConsentChimeraActivity;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onClick(Landroid/view/View;)V
+    .locals 3
+
+    iget-object p1, p0, Lxai;->a:Lcom/google/android/gms/auth/api/phone/ui/BrowserConsentChimeraActivity;
+
+    iget-object v0, p1, Lcom/google/android/gms/auth/api/phone/ui/BrowserConsentChimeraActivity;->k:Lxaz;
+
+    iget-object v1, p1, Lcom/google/android/gms/auth/api/phone/ui/BrowserConsentChimeraActivity;->l:Landroid/content/Context;
+
+    iget-object p1, p1, Lcom/google/android/gms/auth/api/phone/ui/BrowserConsentChimeraActivity;->m:Ljava/lang/String;
+
+    sget-object v2, Lesqq;->b:Lesqq;
+
+    invoke-static {p1, v2}, Lxaz;->b(Ljava/lang/String;Lesqq;)Lxay;
+
+    move-result-object p1
+
+    invoke-virtual {v0, v1, p1}, Lxaz;->e(Landroid/content/Context;Lxay;)V
+
+    iget-object p1, p0, Lxai;->a:Lcom/google/android/gms/auth/api/phone/ui/BrowserConsentChimeraActivity;
+
+    iget-object v0, p1, Lcom/google/android/gms/auth/api/phone/ui/BrowserConsentChimeraActivity;->n:Lwzp;
+
+    invoke-virtual {v0}, Lwzp;->d()V
+
+    const/4 v0, -0x1
+
+    invoke-virtual {p1, v0}, Lojo;->setResult(I)V
+
+    iget-object p0, p0, Lxai;->a:Lcom/google/android/gms/auth/api/phone/ui/BrowserConsentChimeraActivity;
+
+    invoke-virtual {p0}, Lojo;->finish()V
+
+    return-void
+.end method

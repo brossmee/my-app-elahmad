@@ -1,0 +1,43 @@
+.class public interface abstract Landroid/service/autofill/ValueFinder;
+.super Ljava/lang/Object;
+
+
+# virtual methods
+.method public findByAutofillId(Landroid/view/autofill/AutofillId;)Ljava/lang/String;
+    .locals 1
+
+    invoke-interface {p0, p1}, Landroid/service/autofill/ValueFinder;->findRawValueByAutofillId(Landroid/view/autofill/AutofillId;)Landroid/view/autofill/AutofillValue;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_1
+
+    invoke-virtual {p1}, Landroid/view/autofill/AutofillValue;->isText()Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {p1}, Landroid/view/autofill/AutofillValue;->getTextValue()Ljava/lang/CharSequence;
+
+    move-result-object p1
+
+    invoke-interface {p1}, Ljava/lang/CharSequence;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    goto :goto_1
+
+    :cond_1
+    :goto_0
+    const/4 p1, 0x0
+
+    :goto_1
+    return-object p1
+.end method
+
+.method public abstract findRawValueByAutofillId(Landroid/view/autofill/AutofillId;)Landroid/view/autofill/AutofillValue;
+.end method

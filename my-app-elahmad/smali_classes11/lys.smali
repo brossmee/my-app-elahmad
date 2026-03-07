@@ -1,0 +1,64 @@
+.class public final Llys;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Llzq;
+.implements Llyu;
+
+
+# instance fields
+.field private final a:Landroid/content/Context;
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Llys;->a:Landroid/content/Context;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Ljava/lang/Class;
+    .locals 0
+
+    const-class p0, Ljava/io/InputStream;
+
+    return-object p0
+.end method
+
+.method public final b(Llzy;)Llzp;
+    .locals 1
+
+    new-instance p1, Llyv;
+
+    iget-object v0, p0, Llys;->a:Landroid/content/Context;
+
+    invoke-direct {p1, v0, p0}, Llyv;-><init>(Landroid/content/Context;Llyu;)V
+
+    return-object p1
+.end method
+
+.method public final synthetic c(Landroid/content/res/Resources$Theme;Landroid/content/res/Resources;I)Ljava/lang/Object;
+    .locals 0
+
+    invoke-virtual {p2, p3}, Landroid/content/res/Resources;->openRawResource(I)Ljava/io/InputStream;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final synthetic d(Ljava/lang/Object;)V
+    .locals 0
+
+    check-cast p1, Ljava/io/InputStream;
+
+    invoke-virtual {p1}, Ljava/io/InputStream;->close()V
+
+    return-void
+.end method

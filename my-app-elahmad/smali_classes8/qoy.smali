@@ -1,0 +1,29 @@
+.class public final Lqoy;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Ldwbk;
+
+
+# instance fields
+.field public final a:I
+
+.field public final b:I
+
+.field public final c:Landroid/view/View$OnClickListener;
+
+
+# direct methods
+.method public constructor <init>(IILandroid/view/View$OnClickListener;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Lqoy;->a:I
+
+    iput p2, p0, Lqoy;->b:I
+
+    iput-object p3, p0, Lqoy;->c:Landroid/view/View$OnClickListener;
+
+    return-void
+.end method

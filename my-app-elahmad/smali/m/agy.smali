@@ -1,0 +1,36 @@
+.class public final Lm/agy;
+.super Lm/ahe;
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 1
+
+    invoke-static {p1}, Lm/w$$ExternalSyntheticApiModelOutline0;->m(Landroid/content/Context;)Landroid/adservices/topics/TopicsManager;
+
+    move-result-object p1
+
+    const-string v0, "get(context)"
+
+    invoke-static {p1, v0}, Lm/dgn;->c(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-direct {p0, p1}, Lm/ahe;-><init>(Landroid/adservices/topics/TopicsManager;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final b(Lm/ago;)Landroid/adservices/topics/GetTopicsRequest;
+    .locals 1
+
+    const-string v0, "request"
+
+    invoke-static {p1, v0}, Lm/dgn;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-static {p1}, Lm/agp;->a(Lm/ago;)Landroid/adservices/topics/GetTopicsRequest;
+
+    move-result-object p1
+
+    return-object p1
+.end method

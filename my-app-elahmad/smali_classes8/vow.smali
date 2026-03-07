@@ -1,0 +1,41 @@
+.class public final synthetic Lvow;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lbfxo;
+
+
+# direct methods
+.method public synthetic constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    check-cast p1, Lerfs;
+
+    invoke-static {p1}, Lerdw;->j(Ljava/lang/Iterable;)Lerdw;
+
+    move-result-object p0
+
+    new-instance p1, Lvpn;
+
+    invoke-direct {p1}, Lvpn;-><init>()V
+
+    invoke-virtual {p0, p1}, Lerdw;->i(Lequs;)Lerdw;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Lerdw;->n()Lerfs;
+
+    move-result-object p0
+
+    return-object p0
+.end method

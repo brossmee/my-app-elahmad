@@ -1,0 +1,39 @@
+.class public final synthetic Lvee;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lgrj;
+
+
+# instance fields
+.field public final synthetic a:Lbfua;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lbfua;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lvee;->a:Lbfua;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final eC(Ljava/lang/Object;)V
+    .locals 0
+
+    check-cast p1, Ljava/lang/Integer;
+
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+
+    move-result p1
+
+    iget-object p0, p0, Lvee;->a:Lbfua;
+
+    invoke-virtual {p0, p1}, Lbfua;->b(I)V
+
+    return-void
+.end method

@@ -1,0 +1,125 @@
+.class public final Latxf;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lgvg;
+
+
+# instance fields
+.field final synthetic a:Lcom/google/android/gms/family/v2/create/FamilyCreationChimeraActivity;
+
+
+# direct methods
+.method public constructor <init>(Lcom/google/android/gms/family/v2/create/FamilyCreationChimeraActivity;)V
+    .locals 0
+
+    iput-object p1, p0, Latxf;->a:Lcom/google/android/gms/family/v2/create/FamilyCreationChimeraActivity;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(ILandroid/os/Bundle;)Lgvt;
+    .locals 2
+
+    new-instance p1, Laubh;
+
+    iget-object p2, p0, Latxf;->a:Lcom/google/android/gms/family/v2/create/FamilyCreationChimeraActivity;
+
+    iget-object v0, p2, Lcom/google/android/gms/family/v2/create/FamilyCreationChimeraActivity;->k:Ljava/lang/String;
+
+    invoke-static {v0}, Lequr;->A(Ljava/lang/Object;)V
+
+    iget-object p0, p0, Latxf;->a:Lcom/google/android/gms/family/v2/create/FamilyCreationChimeraActivity;
+
+    iget-object v1, p0, Lcom/google/android/gms/family/v2/create/FamilyCreationChimeraActivity;->C:Latrq;
+
+    iget-object p0, p0, Lcom/google/android/gms/family/v2/create/FamilyCreationChimeraActivity;->l:Latrs;
+
+    invoke-direct {p1, p2, v0, v1, p0}, Laubh;-><init>(Landroid/content/Context;Ljava/lang/String;Latrq;Latrs;)V
+
+    return-object p1
+.end method
+
+.method public final bridge synthetic b(Lgvt;Ljava/lang/Object;)V
+    .locals 1
+
+    check-cast p2, Latti;
+
+    iget-boolean p1, p2, Latti;->b:Z
+
+    if-nez p1, :cond_0
+
+    iget-object p1, p0, Latxf;->a:Lcom/google/android/gms/family/v2/create/FamilyCreationChimeraActivity;
+
+    iget-object p1, p1, Lcom/google/android/gms/family/v2/create/FamilyCreationChimeraActivity;->B:Lattk;
+
+    const/4 p2, 0x3
+
+    const/16 v0, 0x1a
+
+    invoke-virtual {p1, p2, v0}, Lattk;->e(II)V
+
+    iget-object p1, p0, Latxf;->a:Lcom/google/android/gms/family/v2/create/FamilyCreationChimeraActivity;
+
+    new-instance p2, Latxd;
+
+    invoke-direct {p2, p0}, Latxd;-><init>(Latxf;)V
+
+    new-instance v0, Latxe;
+
+    invoke-direct {v0, p0}, Latxe;-><init>(Latxf;)V
+
+    invoke-static {p1, p2, v0}, Latrw;->c(Landroid/content/Context;Landroid/content/DialogInterface$OnClickListener;Landroid/content/DialogInterface$OnClickListener;)Landroid/app/Dialog;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Landroid/app/Dialog;->show()V
+
+    return-void
+
+    :cond_0
+    iget-object p1, p2, Latti;->a:Ljava/lang/Object;
+
+    check-cast p1, Leyej;
+
+    invoke-static {p1}, Lequr;->A(Ljava/lang/Object;)V
+
+    iget-object p2, p0, Latxf;->a:Lcom/google/android/gms/family/v2/create/FamilyCreationChimeraActivity;
+
+    iget-boolean v0, p1, Leyej;->d:Z
+
+    iput-boolean v0, p2, Lcom/google/android/gms/family/v2/create/FamilyCreationChimeraActivity;->q:Z
+
+    iget p1, p1, Leyej;->e:I
+
+    invoke-static {p1}, Leydq;->b(I)Leydq;
+
+    move-result-object p1
+
+    if-nez p1, :cond_1
+
+    sget-object p1, Leydq;->a:Leydq;
+
+    :cond_1
+    iput-object p1, p2, Lcom/google/android/gms/family/v2/create/FamilyCreationChimeraActivity;->p:Leydq;
+
+    const/4 p1, 0x7
+
+    invoke-virtual {p2, p1}, Lcom/google/android/gms/family/v2/create/FamilyCreationChimeraActivity;->A(I)V
+
+    iget-object p0, p0, Latxf;->a:Lcom/google/android/gms/family/v2/create/FamilyCreationChimeraActivity;
+
+    invoke-virtual {p0}, Lcom/google/android/gms/family/v2/create/FamilyCreationChimeraActivity;->n()V
+
+    return-void
+.end method
+
+.method public final c(Lgvt;)V
+    .locals 0
+
+    return-void
+.end method
