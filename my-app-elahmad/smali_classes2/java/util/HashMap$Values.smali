@@ -1,0 +1,205 @@
+.class final Ljava/util/HashMap$Values;
+.super Ljava/util/AbstractCollection;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Ljava/util/HashMap;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x10
+    name = "Values"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/util/AbstractCollection<",
+        "TV;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Ljava/util/HashMap;
+
+
+# direct methods
+.method constructor <init>(Ljava/util/HashMap;)V
+    .locals 0
+
+    iput-object p1, p0, Ljava/util/HashMap$Values;->this$0:Ljava/util/HashMap;
+
+    invoke-direct {p0}, Ljava/util/AbstractCollection;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final clear()V
+    .locals 1
+
+    iget-object v0, p0, Ljava/util/HashMap$Values;->this$0:Ljava/util/HashMap;
+
+    invoke-virtual {v0}, Ljava/util/HashMap;->clear()V
+
+    return-void
+.end method
+
+.method public final contains(Ljava/lang/Object;)Z
+    .locals 1
+
+    iget-object v0, p0, Ljava/util/HashMap$Values;->this$0:Ljava/util/HashMap;
+
+    invoke-virtual {v0, p1}, Ljava/util/HashMap;->containsValue(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final forEach(Ljava/util/function/Consumer;)V
+    .locals 5
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/function/Consumer<",
+            "-TV;>;)V"
+        }
+    .end annotation
+
+    if-eqz p1, :cond_4
+
+    iget-object v0, p0, Ljava/util/HashMap$Values;->this$0:Ljava/util/HashMap;
+
+    iget v0, v0, Ljava/util/HashMap;->size:I
+
+    if-lez v0, :cond_3
+
+    iget-object v0, p0, Ljava/util/HashMap$Values;->this$0:Ljava/util/HashMap;
+
+    iget-object v0, v0, Ljava/util/HashMap;->table:[Ljava/util/HashMap$Node;
+
+    if-eqz v0, :cond_3
+
+    iget-object v1, p0, Ljava/util/HashMap$Values;->this$0:Ljava/util/HashMap;
+
+    iget v1, v1, Ljava/util/HashMap;->modCount:I
+
+    const/4 v2, 0x0
+
+    :goto_0
+    array-length v3, v0
+
+    if-ge v2, v3, :cond_1
+
+    iget-object v3, p0, Ljava/util/HashMap$Values;->this$0:Ljava/util/HashMap;
+
+    iget v3, v3, Ljava/util/HashMap;->modCount:I
+
+    if-ne v3, v1, :cond_1
+
+    aget-object v3, v0, v2
+
+    :goto_1
+    if-eqz v3, :cond_0
+
+    iget-object v4, v3, Ljava/util/HashMap$Node;->value:Ljava/lang/Object;
+
+    invoke-interface {p1, v4}, Ljava/util/function/Consumer;->accept(Ljava/lang/Object;)V
+
+    iget-object v3, v3, Ljava/util/HashMap$Node;->next:Ljava/util/HashMap$Node;
+
+    goto :goto_1
+
+    :cond_0
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_0
+
+    :cond_1
+    iget-object p1, p0, Ljava/util/HashMap$Values;->this$0:Ljava/util/HashMap;
+
+    iget p1, p1, Ljava/util/HashMap;->modCount:I
+
+    if-ne p1, v1, :cond_2
+
+    goto :goto_2
+
+    :cond_2
+    new-instance p1, Ljava/util/ConcurrentModificationException;
+
+    invoke-direct {p1}, Ljava/util/ConcurrentModificationException;-><init>()V
+
+    throw p1
+
+    :cond_3
+    :goto_2
+    return-void
+
+    :cond_4
+    new-instance p1, Ljava/lang/NullPointerException;
+
+    invoke-direct {p1}, Ljava/lang/NullPointerException;-><init>()V
+
+    throw p1
+.end method
+
+.method public final iterator()Ljava/util/Iterator;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Iterator<",
+            "TV;>;"
+        }
+    .end annotation
+
+    new-instance v0, Ljava/util/HashMap$ValueIterator;
+
+    iget-object v1, p0, Ljava/util/HashMap$Values;->this$0:Ljava/util/HashMap;
+
+    invoke-direct {v0, v1}, Ljava/util/HashMap$ValueIterator;-><init>(Ljava/util/HashMap;)V
+
+    return-object v0
+.end method
+
+.method public final size()I
+    .locals 1
+
+    iget-object v0, p0, Ljava/util/HashMap$Values;->this$0:Ljava/util/HashMap;
+
+    iget v0, v0, Ljava/util/HashMap;->size:I
+
+    return v0
+.end method
+
+.method public final spliterator()Ljava/util/Spliterator;
+    .locals 7
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Spliterator<",
+            "TV;>;"
+        }
+    .end annotation
+
+    new-instance v6, Ljava/util/HashMap$ValueSpliterator;
+
+    iget-object v1, p0, Ljava/util/HashMap$Values;->this$0:Ljava/util/HashMap;
+
+    const/4 v2, 0x0
+
+    const/4 v3, -0x1
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    move-object v0, v6
+
+    invoke-direct/range {v0 .. v5}, Ljava/util/HashMap$ValueSpliterator;-><init>(Ljava/util/HashMap;IIII)V
+
+    return-object v6
+.end method

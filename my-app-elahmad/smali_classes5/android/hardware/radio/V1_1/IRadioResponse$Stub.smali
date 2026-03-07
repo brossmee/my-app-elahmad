@@ -1,0 +1,2845 @@
+.class public abstract Landroid/hardware/radio/V1_1/IRadioResponse$Stub;
+.super Landroid/os/HwBinder;
+
+# interfaces
+.implements Landroid/hardware/radio/V1_1/IRadioResponse;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroid/hardware/radio/V1_1/IRadioResponse;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x409
+    name = "Stub"
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Landroid/os/HwBinder;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public asBinder()Landroid/os/IHwBinder;
+    .locals 0
+
+    return-object p0
+.end method
+
+.method public debug(Landroid/os/NativeHandle;Ljava/util/ArrayList;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Landroid/os/NativeHandle;",
+            "Ljava/util/ArrayList<",
+            "Ljava/lang/String;",
+            ">;)V"
+        }
+    .end annotation
+
+    return-void
+.end method
+
+.method public final getDebugInfo()Landroid/internal/hidl/base/V1_0/DebugInfo;
+    .locals 3
+
+    new-instance v0, Landroid/internal/hidl/base/V1_0/DebugInfo;
+
+    invoke-direct {v0}, Landroid/internal/hidl/base/V1_0/DebugInfo;-><init>()V
+
+    invoke-static {}, Landroid/os/HidlSupport;->getPidIfSharable()I
+
+    move-result v1
+
+    iput v1, v0, Landroid/internal/hidl/base/V1_0/DebugInfo;->pid:I
+
+    const-wide/16 v1, 0x0
+
+    iput-wide v1, v0, Landroid/internal/hidl/base/V1_0/DebugInfo;->ptr:J
+
+    const/4 v1, 0x0
+
+    iput v1, v0, Landroid/internal/hidl/base/V1_0/DebugInfo;->arch:I
+
+    return-object v0
+.end method
+
+.method public final getHashChain()Ljava/util/ArrayList;
+    .locals 5
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/ArrayList<",
+            "[B>;"
+        }
+    .end annotation
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    const/4 v1, 0x3
+
+    new-array v1, v1, [[B
+
+    const/16 v2, 0x20
+
+    new-array v3, v2, [B
+
+    fill-array-data v3, :array_0
+
+    const/4 v4, 0x0
+
+    aput-object v3, v1, v4
+
+    new-array v3, v2, [B
+
+    fill-array-data v3, :array_1
+
+    const/4 v4, 0x1
+
+    aput-object v3, v1, v4
+
+    new-array v2, v2, [B
+
+    fill-array-data v2, :array_2
+
+    const/4 v3, 0x2
+
+    aput-object v2, v1, v3
+
+    invoke-static {v1}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+
+    return-object v0
+
+    nop
+
+    :array_0
+    .array-data 1
+        0x0t
+        0x36t
+        0x6bt
+        0x2ft
+        -0x78t
+        -0x7t
+        -0x14t
+        0x24t
+        0x58t
+        0x1t
+        0x49t
+        0x72t
+        -0x6dt
+        -0x7et
+        0x70t
+        -0x38t
+        0x41t
+        0x3dt
+        0x4at
+        -0x4dt
+        0x3t
+        0x21t
+        -0x72t
+        0x37t
+        -0x41t
+        0x3at
+        -0x23t
+        0x2bt
+        -0x72t
+        0x6bt
+        -0x7et
+        -0x66t
+    .end array-data
+
+    :array_1
+    .array-data 1
+        -0x44t
+        0x3ct
+        -0x74t
+        0x23t
+        0x30t
+        -0x7bt
+        -0x4t
+        -0x5dt
+        -0x79t
+        -0x63t
+        -0x39t
+        0x4bt
+        0x49t
+        0xbt
+        -0x62t
+        0x5bt
+        -0x3ft
+        0x6t
+        0x32t
+        0x58t
+        0x47t
+        0xdt
+        0x3bt
+        0x4ct
+        0x12t
+        -0x9t
+        -0x59t
+        0x4bt
+        -0xet
+        0x15t
+        -0x35t
+        -0x43t
+    .end array-data
+
+    :array_2
+    .array-data 1
+        -0x14t
+        0x7ft
+        -0x29t
+        -0x62t
+        -0x30t
+        0x2dt
+        -0x6t
+        -0x7bt
+        -0x44t
+        0x49t
+        -0x6ct
+        0x26t
+        -0x53t
+        -0x52t
+        0x3et
+        -0x42t
+        0x23t
+        -0x11t
+        0x5t
+        0x24t
+        -0xdt
+        -0x33t
+        0x69t
+        0x57t
+        0x13t
+        -0x6dt
+        0x24t
+        -0x48t
+        0x3bt
+        0x18t
+        -0x36t
+        0x4ct
+    .end array-data
+.end method
+
+.method public final interfaceChain()Ljava/util/ArrayList;
+    .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/ArrayList<",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    const-string v1, "android.hardware.radio@1.1::IRadioResponse"
+
+    const-string v2, "android.hardware.radio@1.0::IRadioResponse"
+
+    const-string v3, "android.hidl.base@1.0::IBase"
+
+    filled-new-array {v1, v2, v3}, [Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+
+    return-object v0
+.end method
+
+.method public final interfaceDescriptor()Ljava/lang/String;
+    .locals 1
+
+    const-string v0, "android.hardware.radio@1.1::IRadioResponse"
+
+    return-object v0
+.end method
+
+.method public final linkToDeath(Landroid/os/IHwBinder$DeathRecipient;J)Z
+    .locals 0
+
+    const/4 p1, 0x1
+
+    return p1
+.end method
+
+.method public final notifySyspropsChanged()V
+    .locals 0
+
+    invoke-static {}, Landroid/os/HwBinder;->enableInstrumentation()V
+
+    return-void
+.end method
+
+.method public onTransact(ILandroid/os/HwParcel;Landroid/os/HwParcel;I)V
+    .locals 7
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+
+    const-string p4, "android.hardware.radio@1.1::IRadioResponse"
+
+    const/4 v0, 0x0
+
+    const-string v1, "android.hidl.base@1.0::IBase"
+
+    const-string v2, "android.hardware.radio@1.0::IRadioResponse"
+
+    sparse-switch p1, :sswitch_data_0
+
+    goto/16 :goto_1
+
+    :sswitch_0
+    invoke-virtual {p2, v1}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->notifySyspropsChanged()V
+
+    goto/16 :goto_1
+
+    :sswitch_1
+    invoke-virtual {p2, v1}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getDebugInfo()Landroid/internal/hidl/base/V1_0/DebugInfo;
+
+    move-result-object p1
+
+    invoke-virtual {p3, v0}, Landroid/os/HwParcel;->writeStatus(I)V
+
+    invoke-virtual {p1, p3}, Landroid/internal/hidl/base/V1_0/DebugInfo;->writeToParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p3}, Landroid/os/HwParcel;->send()V
+
+    goto/16 :goto_1
+
+    :sswitch_2
+    invoke-virtual {p2, v1}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->ping()V
+
+    invoke-virtual {p3, v0}, Landroid/os/HwParcel;->writeStatus(I)V
+
+    invoke-virtual {p3}, Landroid/os/HwParcel;->send()V
+
+    goto/16 :goto_1
+
+    :sswitch_3
+    goto/16 :goto_1
+
+    :sswitch_4
+    invoke-virtual {p2, v1}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setHALInstrumentation()V
+
+    goto/16 :goto_1
+
+    :sswitch_5
+    invoke-virtual {p2, v1}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getHashChain()Ljava/util/ArrayList;
+
+    move-result-object p1
+
+    invoke-virtual {p3, v0}, Landroid/os/HwParcel;->writeStatus(I)V
+
+    new-instance p2, Landroid/os/HwBlob;
+
+    const/16 p4, 0x10
+
+    invoke-direct {p2, p4}, Landroid/os/HwBlob;-><init>(I)V
+
+    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
+
+    move-result p4
+
+    const-wide/16 v1, 0x8
+
+    invoke-virtual {p2, v1, v2, p4}, Landroid/os/HwBlob;->putInt32(JI)V
+
+    const-wide/16 v1, 0xc
+
+    invoke-virtual {p2, v1, v2, v0}, Landroid/os/HwBlob;->putBool(JZ)V
+
+    new-instance v1, Landroid/os/HwBlob;
+
+    mul-int/lit8 v2, p4, 0x20
+
+    invoke-direct {v1, v2}, Landroid/os/HwBlob;-><init>(I)V
+
+    nop
+
+    :goto_0
+    if-ge v0, p4, :cond_1
+
+    mul-int/lit8 v2, v0, 0x20
+
+    int-to-long v2, v2
+
+    invoke-virtual {p1, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, [B
+
+    if-eqz v4, :cond_0
+
+    array-length v5, v4
+
+    const/16 v6, 0x20
+
+    if-ne v5, v6, :cond_0
+
+    invoke-virtual {v1, v2, v3, v4}, Landroid/os/HwBlob;->putInt8Array(J[B)V
+
+    nop
+
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    const-string p2, "Array element is not of the expected length"
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_1
+    const-wide/16 v2, 0x0
+
+    invoke-virtual {p2, v2, v3, v1}, Landroid/os/HwBlob;->putBlob(JLandroid/os/HwBlob;)V
+
+    invoke-virtual {p3, p2}, Landroid/os/HwParcel;->writeBuffer(Landroid/os/HwBlob;)V
+
+    invoke-virtual {p3}, Landroid/os/HwParcel;->send()V
+
+    goto/16 :goto_1
+
+    :sswitch_6
+    invoke-virtual {p2, v1}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->interfaceDescriptor()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {p3, v0}, Landroid/os/HwParcel;->writeStatus(I)V
+
+    invoke-virtual {p3, p1}, Landroid/os/HwParcel;->writeString(Ljava/lang/String;)V
+
+    invoke-virtual {p3}, Landroid/os/HwParcel;->send()V
+
+    goto/16 :goto_1
+
+    :sswitch_7
+    invoke-virtual {p2, v1}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readNativeHandle()Landroid/os/NativeHandle;
+
+    move-result-object p1
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readStringVector()Ljava/util/ArrayList;
+
+    move-result-object p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->debug(Landroid/os/NativeHandle;Ljava/util/ArrayList;)V
+
+    invoke-virtual {p3, v0}, Landroid/os/HwParcel;->writeStatus(I)V
+
+    invoke-virtual {p3}, Landroid/os/HwParcel;->send()V
+
+    goto/16 :goto_1
+
+    :sswitch_8
+    invoke-virtual {p2, v1}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->interfaceChain()Ljava/util/ArrayList;
+
+    move-result-object p1
+
+    invoke-virtual {p3, v0}, Landroid/os/HwParcel;->writeStatus(I)V
+
+    invoke-virtual {p3, p1}, Landroid/os/HwParcel;->writeStringVector(Ljava/util/ArrayList;)V
+
+    invoke-virtual {p3}, Landroid/os/HwParcel;->send()V
+
+    goto/16 :goto_1
+
+    :sswitch_9
+    invoke-virtual {p2, p4}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->stopKeepaliveResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_a
+    invoke-virtual {p2, p4}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    new-instance p3, Landroid/hardware/radio/V1_1/KeepaliveStatus;
+
+    invoke-direct {p3}, Landroid/hardware/radio/V1_1/KeepaliveStatus;-><init>()V
+
+    invoke-virtual {p3, p2}, Landroid/hardware/radio/V1_1/KeepaliveStatus;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1, p3}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->startKeepaliveResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Landroid/hardware/radio/V1_1/KeepaliveStatus;)V
+
+    goto/16 :goto_1
+
+    :sswitch_b
+    invoke-virtual {p2, p4}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->stopNetworkScanResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_c
+    invoke-virtual {p2, p4}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->startNetworkScanResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_d
+    invoke-virtual {p2, p4}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setSimCardPowerResponse_1_1(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_e
+    invoke-virtual {p2, p4}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setCarrierInfoForImsiEncryptionResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_f
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readInt32()I
+
+    move-result p1
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->acknowledgeRequest(I)V
+
+    goto/16 :goto_1
+
+    :sswitch_10
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setSimCardPowerResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_11
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setIndicationFilterResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_12
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->sendDeviceStateResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_13
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readBool()Z
+
+    move-result p3
+
+    new-instance p4, Landroid/hardware/radio/V1_0/CarrierRestrictions;
+
+    invoke-direct {p4}, Landroid/hardware/radio/V1_0/CarrierRestrictions;-><init>()V
+
+    invoke-virtual {p4, p2}, Landroid/hardware/radio/V1_0/CarrierRestrictions;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1, p3, p4}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getAllowedCarriersResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;ZLandroid/hardware/radio/V1_0/CarrierRestrictions;)V
+
+    goto/16 :goto_1
+
+    :sswitch_14
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readInt32()I
+
+    move-result p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setAllowedCarriersResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;I)V
+
+    goto/16 :goto_1
+
+    :sswitch_15
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    new-instance p3, Landroid/hardware/radio/V1_0/ActivityStatsInfo;
+
+    invoke-direct {p3}, Landroid/hardware/radio/V1_0/ActivityStatsInfo;-><init>()V
+
+    invoke-virtual {p3, p2}, Landroid/hardware/radio/V1_0/ActivityStatsInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1, p3}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getModemActivityInfoResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Landroid/hardware/radio/V1_0/ActivityStatsInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_16
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    new-instance p3, Landroid/hardware/radio/V1_0/LceDataInfo;
+
+    invoke-direct {p3}, Landroid/hardware/radio/V1_0/LceDataInfo;-><init>()V
+
+    invoke-virtual {p3, p2}, Landroid/hardware/radio/V1_0/LceDataInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1, p3}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->pullLceDataResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Landroid/hardware/radio/V1_0/LceDataInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_17
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    new-instance p3, Landroid/hardware/radio/V1_0/LceStatusInfo;
+
+    invoke-direct {p3}, Landroid/hardware/radio/V1_0/LceStatusInfo;-><init>()V
+
+    invoke-virtual {p3, p2}, Landroid/hardware/radio/V1_0/LceStatusInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1, p3}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->stopLceServiceResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Landroid/hardware/radio/V1_0/LceStatusInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_18
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    new-instance p3, Landroid/hardware/radio/V1_0/LceStatusInfo;
+
+    invoke-direct {p3}, Landroid/hardware/radio/V1_0/LceStatusInfo;-><init>()V
+
+    invoke-virtual {p3, p2}, Landroid/hardware/radio/V1_0/LceStatusInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1, p3}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->startLceServiceResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Landroid/hardware/radio/V1_0/LceStatusInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_19
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    new-instance p3, Landroid/hardware/radio/V1_0/RadioCapability;
+
+    invoke-direct {p3}, Landroid/hardware/radio/V1_0/RadioCapability;-><init>()V
+
+    invoke-virtual {p3, p2}, Landroid/hardware/radio/V1_0/RadioCapability;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1, p3}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setRadioCapabilityResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Landroid/hardware/radio/V1_0/RadioCapability;)V
+
+    goto/16 :goto_1
+
+    :sswitch_1a
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    new-instance p3, Landroid/hardware/radio/V1_0/RadioCapability;
+
+    invoke-direct {p3}, Landroid/hardware/radio/V1_0/RadioCapability;-><init>()V
+
+    invoke-virtual {p3, p2}, Landroid/hardware/radio/V1_0/RadioCapability;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1, p3}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getRadioCapabilityResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Landroid/hardware/radio/V1_0/RadioCapability;)V
+
+    goto/16 :goto_1
+
+    :sswitch_1b
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->requestShutdownResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_1c
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setDataProfileResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_1d
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    new-instance p3, Landroid/hardware/radio/V1_0/IccIoResult;
+
+    invoke-direct {p3}, Landroid/hardware/radio/V1_0/IccIoResult;-><init>()V
+
+    invoke-virtual {p3, p2}, Landroid/hardware/radio/V1_0/IccIoResult;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1, p3}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->requestIccSimAuthenticationResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Landroid/hardware/radio/V1_0/IccIoResult;)V
+
+    goto/16 :goto_1
+
+    :sswitch_1e
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-static {p2}, Landroid/hardware/radio/V1_0/HardwareConfig;->readVectorFromParcel(Landroid/os/HwParcel;)Ljava/util/ArrayList;
+
+    move-result-object p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getHardwareConfigResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Ljava/util/ArrayList;)V
+
+    goto/16 :goto_1
+
+    :sswitch_1f
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setDataAllowedResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_20
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setUiccSubscriptionResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_21
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->nvResetConfigResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_22
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->nvWriteCdmaPrlResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_23
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->nvWriteItemResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_24
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readString()Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->nvReadItemResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Ljava/lang/String;)V
+
+    goto/16 :goto_1
+
+    :sswitch_25
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    new-instance p3, Landroid/hardware/radio/V1_0/IccIoResult;
+
+    invoke-direct {p3}, Landroid/hardware/radio/V1_0/IccIoResult;-><init>()V
+
+    invoke-virtual {p3, p2}, Landroid/hardware/radio/V1_0/IccIoResult;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1, p3}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->iccTransmitApduLogicalChannelResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Landroid/hardware/radio/V1_0/IccIoResult;)V
+
+    goto/16 :goto_1
+
+    :sswitch_26
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->iccCloseLogicalChannelResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_27
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readInt32()I
+
+    move-result p3
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readInt8Vector()Ljava/util/ArrayList;
+
+    move-result-object p2
+
+    invoke-virtual {p0, p1, p3, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->iccOpenLogicalChannelResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;ILjava/util/ArrayList;)V
+
+    goto/16 :goto_1
+
+    :sswitch_28
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    new-instance p3, Landroid/hardware/radio/V1_0/IccIoResult;
+
+    invoke-direct {p3}, Landroid/hardware/radio/V1_0/IccIoResult;-><init>()V
+
+    invoke-virtual {p3, p2}, Landroid/hardware/radio/V1_0/IccIoResult;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1, p3}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->iccTransmitApduBasicChannelResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Landroid/hardware/radio/V1_0/IccIoResult;)V
+
+    goto/16 :goto_1
+
+    :sswitch_29
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    new-instance p3, Landroid/hardware/radio/V1_0/SendSmsResult;
+
+    invoke-direct {p3}, Landroid/hardware/radio/V1_0/SendSmsResult;-><init>()V
+
+    invoke-virtual {p3, p2}, Landroid/hardware/radio/V1_0/SendSmsResult;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1, p3}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->sendImsSmsResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Landroid/hardware/radio/V1_0/SendSmsResult;)V
+
+    goto/16 :goto_1
+
+    :sswitch_2a
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readBool()Z
+
+    move-result p3
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readInt32()I
+
+    move-result p2
+
+    invoke-virtual {p0, p1, p3, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getImsRegistrationStateResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;ZI)V
+
+    goto/16 :goto_1
+
+    :sswitch_2b
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setInitialAttachApnResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_2c
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setCellInfoListRateResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_2d
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-static {p2}, Landroid/hardware/radio/V1_0/CellInfo;->readVectorFromParcel(Landroid/os/HwParcel;)Ljava/util/ArrayList;
+
+    move-result-object p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getCellInfoListResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Ljava/util/ArrayList;)V
+
+    goto/16 :goto_1
+
+    :sswitch_2e
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readInt32()I
+
+    move-result p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getVoiceRadioTechnologyResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;I)V
+
+    goto/16 :goto_1
+
+    :sswitch_2f
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    new-instance p3, Landroid/hardware/radio/V1_0/IccIoResult;
+
+    invoke-direct {p3}, Landroid/hardware/radio/V1_0/IccIoResult;-><init>()V
+
+    invoke-virtual {p3, p2}, Landroid/hardware/radio/V1_0/IccIoResult;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1, p3}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->sendEnvelopeWithStatusResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Landroid/hardware/radio/V1_0/IccIoResult;)V
+
+    goto/16 :goto_1
+
+    :sswitch_30
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->acknowledgeIncomingGsmSmsWithPduResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_31
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readString()Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->requestIsimAuthenticationResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Ljava/lang/String;)V
+
+    goto/16 :goto_1
+
+    :sswitch_32
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readInt32()I
+
+    move-result p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getCdmaSubscriptionSourceResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;I)V
+
+    goto/16 :goto_1
+
+    :sswitch_33
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->reportStkServiceIsRunningResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_34
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->reportSmsMemoryStatusResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_35
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setSmscAddressResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_36
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readString()Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getSmscAddressResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Ljava/lang/String;)V
+
+    goto/16 :goto_1
+
+    :sswitch_37
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->exitEmergencyCallbackModeResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_38
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance v1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {v1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {v1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readString()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readString()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readString()Ljava/lang/String;
+
+    move-result-object v5
+
+    move-object v0, p0
+
+    invoke-virtual/range {v0 .. v5}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getDeviceIdentityResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    goto/16 :goto_1
+
+    :sswitch_39
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->deleteSmsOnRuimResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_3a
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readInt32()I
+
+    move-result p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->writeSmsToRuimResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;I)V
+
+    goto/16 :goto_1
+
+    :sswitch_3b
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance v1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {v1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {v1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readString()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readString()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readString()Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readString()Ljava/lang/String;
+
+    move-result-object v6
+
+    move-object v0, p0
+
+    invoke-virtual/range {v0 .. v6}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getCDMASubscriptionResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    goto/16 :goto_1
+
+    :sswitch_3c
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setCdmaBroadcastActivationResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_3d
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setCdmaBroadcastConfigResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_3e
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-static {p2}, Landroid/hardware/radio/V1_0/CdmaBroadcastSmsConfigInfo;->readVectorFromParcel(Landroid/os/HwParcel;)Ljava/util/ArrayList;
+
+    move-result-object p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getCdmaBroadcastConfigResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Ljava/util/ArrayList;)V
+
+    goto/16 :goto_1
+
+    :sswitch_3f
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setGsmBroadcastActivationResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_40
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setGsmBroadcastConfigResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_41
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-static {p2}, Landroid/hardware/radio/V1_0/GsmBroadcastSmsConfigInfo;->readVectorFromParcel(Landroid/os/HwParcel;)Ljava/util/ArrayList;
+
+    move-result-object p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getGsmBroadcastConfigResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Ljava/util/ArrayList;)V
+
+    goto/16 :goto_1
+
+    :sswitch_42
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->acknowledgeLastIncomingCdmaSmsResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_43
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    new-instance p3, Landroid/hardware/radio/V1_0/SendSmsResult;
+
+    invoke-direct {p3}, Landroid/hardware/radio/V1_0/SendSmsResult;-><init>()V
+
+    invoke-virtual {p3, p2}, Landroid/hardware/radio/V1_0/SendSmsResult;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1, p3}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->sendCdmaSmsResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Landroid/hardware/radio/V1_0/SendSmsResult;)V
+
+    goto/16 :goto_1
+
+    :sswitch_44
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->sendBurstDtmfResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_45
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->sendCDMAFeatureCodeResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_46
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readBool()Z
+
+    move-result p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getPreferredVoicePrivacyResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Z)V
+
+    goto/16 :goto_1
+
+    :sswitch_47
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setPreferredVoicePrivacyResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_48
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readInt32()I
+
+    move-result p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getTTYModeResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;I)V
+
+    goto/16 :goto_1
+
+    :sswitch_49
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setTTYModeResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_4a
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readInt32()I
+
+    move-result p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getCdmaRoamingPreferenceResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;I)V
+
+    goto/16 :goto_1
+
+    :sswitch_4b
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setCdmaRoamingPreferenceResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_4c
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setCdmaSubscriptionSourceResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_4d
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setLocationUpdatesResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_4e
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-static {p2}, Landroid/hardware/radio/V1_0/NeighboringCell;->readVectorFromParcel(Landroid/os/HwParcel;)Ljava/util/ArrayList;
+
+    move-result-object p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getNeighboringCidsResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Ljava/util/ArrayList;)V
+
+    goto/16 :goto_1
+
+    :sswitch_4f
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readInt32()I
+
+    move-result p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getPreferredNetworkTypeResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;I)V
+
+    goto/16 :goto_1
+
+    :sswitch_50
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setPreferredNetworkTypeResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_51
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->explicitCallTransferResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_52
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->handleStkCallSetupRequestFromSimResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_53
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->sendTerminalResponseToSimResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_54
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readString()Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->sendEnvelopeResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Ljava/lang/String;)V
+
+    goto/16 :goto_1
+
+    :sswitch_55
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readInt32Vector()Ljava/util/ArrayList;
+
+    move-result-object p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getAvailableBandModesResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Ljava/util/ArrayList;)V
+
+    goto/16 :goto_1
+
+    :sswitch_56
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setBandModeResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_57
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->deleteSmsOnSimResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_58
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readInt32()I
+
+    move-result p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->writeSmsToSimResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;I)V
+
+    goto/16 :goto_1
+
+    :sswitch_59
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setSuppServiceNotificationsResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_5a
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-static {p2}, Landroid/hardware/radio/V1_0/SetupDataCallResult;->readVectorFromParcel(Landroid/os/HwParcel;)Ljava/util/ArrayList;
+
+    move-result-object p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getDataCallListResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Ljava/util/ArrayList;)V
+
+    goto/16 :goto_1
+
+    :sswitch_5b
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readInt32()I
+
+    move-result p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getClipResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;I)V
+
+    goto/16 :goto_1
+
+    :sswitch_5c
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readBool()Z
+
+    move-result p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getMuteResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Z)V
+
+    goto/16 :goto_1
+
+    :sswitch_5d
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setMuteResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_5e
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->separateConnectionResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_5f
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readString()Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getBasebandVersionResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Ljava/lang/String;)V
+
+    goto/16 :goto_1
+
+    :sswitch_60
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->stopDtmfResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_61
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->startDtmfResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_62
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-static {p2}, Landroid/hardware/radio/V1_0/OperatorInfo;->readVectorFromParcel(Landroid/os/HwParcel;)Ljava/util/ArrayList;
+
+    move-result-object p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getAvailableNetworksResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Ljava/util/ArrayList;)V
+
+    goto/16 :goto_1
+
+    :sswitch_63
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setNetworkSelectionModeManualResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_64
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setNetworkSelectionModeAutomaticResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_65
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readBool()Z
+
+    move-result p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getNetworkSelectionModeResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Z)V
+
+    goto/16 :goto_1
+
+    :sswitch_66
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setBarringPasswordResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_67
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readInt32()I
+
+    move-result p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setFacilityLockForAppResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;I)V
+
+    goto/16 :goto_1
+
+    :sswitch_68
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readInt32()I
+
+    move-result p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getFacilityLockForAppResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;I)V
+
+    goto/16 :goto_1
+
+    :sswitch_69
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->deactivateDataCallResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_6a
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->acceptCallResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_6b
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->acknowledgeLastIncomingGsmSmsResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_6c
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setCallWaitingResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_6d
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readBool()Z
+
+    move-result p3
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readInt32()I
+
+    move-result p2
+
+    invoke-virtual {p0, p1, p3, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getCallWaitingResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;ZI)V
+
+    goto/16 :goto_1
+
+    :sswitch_6e
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setCallForwardResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_6f
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-static {p2}, Landroid/hardware/radio/V1_0/CallForwardInfo;->readVectorFromParcel(Landroid/os/HwParcel;)Ljava/util/ArrayList;
+
+    move-result-object p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getCallForwardStatusResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Ljava/util/ArrayList;)V
+
+    goto/16 :goto_1
+
+    :sswitch_70
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setClirResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_71
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readInt32()I
+
+    move-result p3
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readInt32()I
+
+    move-result p2
+
+    invoke-virtual {p0, p1, p3, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getClirResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;II)V
+
+    goto/16 :goto_1
+
+    :sswitch_72
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->cancelPendingUssdResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_73
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->sendUssdResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_74
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    new-instance p3, Landroid/hardware/radio/V1_0/IccIoResult;
+
+    invoke-direct {p3}, Landroid/hardware/radio/V1_0/IccIoResult;-><init>()V
+
+    invoke-virtual {p3, p2}, Landroid/hardware/radio/V1_0/IccIoResult;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1, p3}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->iccIOForAppResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Landroid/hardware/radio/V1_0/IccIoResult;)V
+
+    goto/16 :goto_1
+
+    :sswitch_75
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    new-instance p3, Landroid/hardware/radio/V1_0/SetupDataCallResult;
+
+    invoke-direct {p3}, Landroid/hardware/radio/V1_0/SetupDataCallResult;-><init>()V
+
+    invoke-virtual {p3, p2}, Landroid/hardware/radio/V1_0/SetupDataCallResult;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1, p3}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setupDataCallResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Landroid/hardware/radio/V1_0/SetupDataCallResult;)V
+
+    goto/16 :goto_1
+
+    :sswitch_76
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    new-instance p3, Landroid/hardware/radio/V1_0/SendSmsResult;
+
+    invoke-direct {p3}, Landroid/hardware/radio/V1_0/SendSmsResult;-><init>()V
+
+    invoke-virtual {p3, p2}, Landroid/hardware/radio/V1_0/SendSmsResult;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1, p3}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->sendSMSExpectMoreResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Landroid/hardware/radio/V1_0/SendSmsResult;)V
+
+    goto/16 :goto_1
+
+    :sswitch_77
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    new-instance p3, Landroid/hardware/radio/V1_0/SendSmsResult;
+
+    invoke-direct {p3}, Landroid/hardware/radio/V1_0/SendSmsResult;-><init>()V
+
+    invoke-virtual {p3, p2}, Landroid/hardware/radio/V1_0/SendSmsResult;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1, p3}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->sendSmsResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Landroid/hardware/radio/V1_0/SendSmsResult;)V
+
+    goto/16 :goto_1
+
+    :sswitch_78
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->sendDtmfResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_79
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->setRadioPowerResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_7a
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readString()Ljava/lang/String;
+
+    move-result-object p3
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readString()Ljava/lang/String;
+
+    move-result-object p4
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readString()Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-virtual {p0, p1, p3, p4, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getOperatorResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    goto/16 :goto_1
+
+    :sswitch_7b
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    new-instance p3, Landroid/hardware/radio/V1_0/DataRegStateResult;
+
+    invoke-direct {p3}, Landroid/hardware/radio/V1_0/DataRegStateResult;-><init>()V
+
+    invoke-virtual {p3, p2}, Landroid/hardware/radio/V1_0/DataRegStateResult;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1, p3}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getDataRegistrationStateResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Landroid/hardware/radio/V1_0/DataRegStateResult;)V
+
+    goto/16 :goto_1
+
+    :sswitch_7c
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    new-instance p3, Landroid/hardware/radio/V1_0/VoiceRegStateResult;
+
+    invoke-direct {p3}, Landroid/hardware/radio/V1_0/VoiceRegStateResult;-><init>()V
+
+    invoke-virtual {p3, p2}, Landroid/hardware/radio/V1_0/VoiceRegStateResult;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1, p3}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getVoiceRegistrationStateResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Landroid/hardware/radio/V1_0/VoiceRegStateResult;)V
+
+    goto/16 :goto_1
+
+    :sswitch_7d
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    new-instance p3, Landroid/hardware/radio/V1_0/SignalStrength;
+
+    invoke-direct {p3}, Landroid/hardware/radio/V1_0/SignalStrength;-><init>()V
+
+    invoke-virtual {p3, p2}, Landroid/hardware/radio/V1_0/SignalStrength;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1, p3}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getSignalStrengthResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Landroid/hardware/radio/V1_0/SignalStrength;)V
+
+    goto/16 :goto_1
+
+    :sswitch_7e
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    new-instance p3, Landroid/hardware/radio/V1_0/LastCallFailCauseInfo;
+
+    invoke-direct {p3}, Landroid/hardware/radio/V1_0/LastCallFailCauseInfo;-><init>()V
+
+    invoke-virtual {p3, p2}, Landroid/hardware/radio/V1_0/LastCallFailCauseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1, p3}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getLastCallFailCauseResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Landroid/hardware/radio/V1_0/LastCallFailCauseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_7f
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->rejectCallResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_80
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->conferenceResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_81
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->switchWaitingOrHoldingAndActiveResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_82
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->hangupForegroundResumeBackgroundResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_83
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->hangupWaitingOrBackgroundResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_84
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->hangupConnectionResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_85
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readString()Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getIMSIForAppResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Ljava/lang/String;)V
+
+    goto/16 :goto_1
+
+    :sswitch_86
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->dialResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;)V
+
+    goto/16 :goto_1
+
+    :sswitch_87
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-static {p2}, Landroid/hardware/radio/V1_0/Call;->readVectorFromParcel(Landroid/os/HwParcel;)Ljava/util/ArrayList;
+
+    move-result-object p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getCurrentCallsResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Ljava/util/ArrayList;)V
+
+    goto/16 :goto_1
+
+    :sswitch_88
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readInt32()I
+
+    move-result p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->supplyNetworkDepersonalizationResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;I)V
+
+    goto/16 :goto_1
+
+    :sswitch_89
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readInt32()I
+
+    move-result p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->changeIccPin2ForAppResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;I)V
+
+    goto/16 :goto_1
+
+    :sswitch_8a
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readInt32()I
+
+    move-result p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->changeIccPinForAppResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;I)V
+
+    goto :goto_1
+
+    :sswitch_8b
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readInt32()I
+
+    move-result p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->supplyIccPuk2ForAppResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;I)V
+
+    goto :goto_1
+
+    :sswitch_8c
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readInt32()I
+
+    move-result p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->supplyIccPin2ForAppResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;I)V
+
+    goto :goto_1
+
+    :sswitch_8d
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readInt32()I
+
+    move-result p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->supplyIccPukForAppResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;I)V
+
+    goto :goto_1
+
+    :sswitch_8e
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p2}, Landroid/os/HwParcel;->readInt32()I
+
+    move-result p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->supplyIccPinForAppResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;I)V
+
+    goto :goto_1
+
+    :sswitch_8f
+    invoke-virtual {p2, v2}, Landroid/os/HwParcel;->enforceInterface(Ljava/lang/String;)V
+
+    new-instance p1, Landroid/hardware/radio/V1_0/RadioResponseInfo;
+
+    invoke-direct {p1}, Landroid/hardware/radio/V1_0/RadioResponseInfo;-><init>()V
+
+    invoke-virtual {p1, p2}, Landroid/hardware/radio/V1_0/RadioResponseInfo;->readFromParcel(Landroid/os/HwParcel;)V
+
+    new-instance p3, Landroid/hardware/radio/V1_0/CardStatus;
+
+    invoke-direct {p3}, Landroid/hardware/radio/V1_0/CardStatus;-><init>()V
+
+    invoke-virtual {p3, p2}, Landroid/hardware/radio/V1_0/CardStatus;->readFromParcel(Landroid/os/HwParcel;)V
+
+    invoke-virtual {p0, p1, p3}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->getIccCardStatusResponse(Landroid/hardware/radio/V1_0/RadioResponseInfo;Landroid/hardware/radio/V1_0/CardStatus;)V
+
+    nop
+
+    :goto_1
+    return-void
+
+    :sswitch_data_0
+    .sparse-switch
+        0x1 -> :sswitch_8f
+        0x2 -> :sswitch_8e
+        0x3 -> :sswitch_8d
+        0x4 -> :sswitch_8c
+        0x5 -> :sswitch_8b
+        0x6 -> :sswitch_8a
+        0x7 -> :sswitch_89
+        0x8 -> :sswitch_88
+        0x9 -> :sswitch_87
+        0xa -> :sswitch_86
+        0xb -> :sswitch_85
+        0xc -> :sswitch_84
+        0xd -> :sswitch_83
+        0xe -> :sswitch_82
+        0xf -> :sswitch_81
+        0x10 -> :sswitch_80
+        0x11 -> :sswitch_7f
+        0x12 -> :sswitch_7e
+        0x13 -> :sswitch_7d
+        0x14 -> :sswitch_7c
+        0x15 -> :sswitch_7b
+        0x16 -> :sswitch_7a
+        0x17 -> :sswitch_79
+        0x18 -> :sswitch_78
+        0x19 -> :sswitch_77
+        0x1a -> :sswitch_76
+        0x1b -> :sswitch_75
+        0x1c -> :sswitch_74
+        0x1d -> :sswitch_73
+        0x1e -> :sswitch_72
+        0x1f -> :sswitch_71
+        0x20 -> :sswitch_70
+        0x21 -> :sswitch_6f
+        0x22 -> :sswitch_6e
+        0x23 -> :sswitch_6d
+        0x24 -> :sswitch_6c
+        0x25 -> :sswitch_6b
+        0x26 -> :sswitch_6a
+        0x27 -> :sswitch_69
+        0x28 -> :sswitch_68
+        0x29 -> :sswitch_67
+        0x2a -> :sswitch_66
+        0x2b -> :sswitch_65
+        0x2c -> :sswitch_64
+        0x2d -> :sswitch_63
+        0x2e -> :sswitch_62
+        0x2f -> :sswitch_61
+        0x30 -> :sswitch_60
+        0x31 -> :sswitch_5f
+        0x32 -> :sswitch_5e
+        0x33 -> :sswitch_5d
+        0x34 -> :sswitch_5c
+        0x35 -> :sswitch_5b
+        0x36 -> :sswitch_5a
+        0x37 -> :sswitch_59
+        0x38 -> :sswitch_58
+        0x39 -> :sswitch_57
+        0x3a -> :sswitch_56
+        0x3b -> :sswitch_55
+        0x3c -> :sswitch_54
+        0x3d -> :sswitch_53
+        0x3e -> :sswitch_52
+        0x3f -> :sswitch_51
+        0x40 -> :sswitch_50
+        0x41 -> :sswitch_4f
+        0x42 -> :sswitch_4e
+        0x43 -> :sswitch_4d
+        0x44 -> :sswitch_4c
+        0x45 -> :sswitch_4b
+        0x46 -> :sswitch_4a
+        0x47 -> :sswitch_49
+        0x48 -> :sswitch_48
+        0x49 -> :sswitch_47
+        0x4a -> :sswitch_46
+        0x4b -> :sswitch_45
+        0x4c -> :sswitch_44
+        0x4d -> :sswitch_43
+        0x4e -> :sswitch_42
+        0x4f -> :sswitch_41
+        0x50 -> :sswitch_40
+        0x51 -> :sswitch_3f
+        0x52 -> :sswitch_3e
+        0x53 -> :sswitch_3d
+        0x54 -> :sswitch_3c
+        0x55 -> :sswitch_3b
+        0x56 -> :sswitch_3a
+        0x57 -> :sswitch_39
+        0x58 -> :sswitch_38
+        0x59 -> :sswitch_37
+        0x5a -> :sswitch_36
+        0x5b -> :sswitch_35
+        0x5c -> :sswitch_34
+        0x5d -> :sswitch_33
+        0x5e -> :sswitch_32
+        0x5f -> :sswitch_31
+        0x60 -> :sswitch_30
+        0x61 -> :sswitch_2f
+        0x62 -> :sswitch_2e
+        0x63 -> :sswitch_2d
+        0x64 -> :sswitch_2c
+        0x65 -> :sswitch_2b
+        0x66 -> :sswitch_2a
+        0x67 -> :sswitch_29
+        0x68 -> :sswitch_28
+        0x69 -> :sswitch_27
+        0x6a -> :sswitch_26
+        0x6b -> :sswitch_25
+        0x6c -> :sswitch_24
+        0x6d -> :sswitch_23
+        0x6e -> :sswitch_22
+        0x6f -> :sswitch_21
+        0x70 -> :sswitch_20
+        0x71 -> :sswitch_1f
+        0x72 -> :sswitch_1e
+        0x73 -> :sswitch_1d
+        0x74 -> :sswitch_1c
+        0x75 -> :sswitch_1b
+        0x76 -> :sswitch_1a
+        0x77 -> :sswitch_19
+        0x78 -> :sswitch_18
+        0x79 -> :sswitch_17
+        0x7a -> :sswitch_16
+        0x7b -> :sswitch_15
+        0x7c -> :sswitch_14
+        0x7d -> :sswitch_13
+        0x7e -> :sswitch_12
+        0x7f -> :sswitch_11
+        0x80 -> :sswitch_10
+        0x81 -> :sswitch_f
+        0x82 -> :sswitch_e
+        0x83 -> :sswitch_d
+        0x84 -> :sswitch_c
+        0x85 -> :sswitch_b
+        0x86 -> :sswitch_a
+        0x87 -> :sswitch_9
+        0xf43484e -> :sswitch_8
+        0xf444247 -> :sswitch_7
+        0xf445343 -> :sswitch_6
+        0xf485348 -> :sswitch_5
+        0xf494e54 -> :sswitch_4
+        0xf4c5444 -> :sswitch_3
+        0xf504e47 -> :sswitch_2
+        0xf524546 -> :sswitch_1
+        0xf535953 -> :sswitch_0
+    .end sparse-switch
+.end method
+
+.method public final ping()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public queryLocalInterface(Ljava/lang/String;)Landroid/os/IHwInterface;
+    .locals 1
+
+    const-string v0, "android.hardware.radio@1.1::IRadioResponse"
+
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_0
+
+    return-object p0
+
+    :cond_0
+    const/4 p1, 0x0
+
+    return-object p1
+.end method
+
+.method public registerAsService(Ljava/lang/String;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+
+    invoke-virtual {p0, p1}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->registerService(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final setHALInstrumentation()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 2
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {p0}, Landroid/hardware/radio/V1_1/IRadioResponse$Stub;->interfaceDescriptor()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    const-string v1, "@Stub"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final unlinkToDeath(Landroid/os/IHwBinder$DeathRecipient;)Z
+    .locals 0
+
+    const/4 p1, 0x1
+
+    return p1
+.end method

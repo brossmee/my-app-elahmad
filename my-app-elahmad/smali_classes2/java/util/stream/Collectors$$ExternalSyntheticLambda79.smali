@@ -1,0 +1,39 @@
+.class public final synthetic Ljava/util/stream/Collectors$$ExternalSyntheticLambda79;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Ljava/util/function/BiConsumer;
+
+
+# instance fields
+.field public final synthetic f$0:Ljava/util/function/Function;
+
+.field public final synthetic f$1:Ljava/util/function/BiConsumer;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ljava/util/function/Function;Ljava/util/function/BiConsumer;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ljava/util/stream/Collectors$$ExternalSyntheticLambda79;->f$0:Ljava/util/function/Function;
+
+    iput-object p2, p0, Ljava/util/stream/Collectors$$ExternalSyntheticLambda79;->f$1:Ljava/util/function/BiConsumer;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final accept(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 2
+
+    iget-object v0, p0, Ljava/util/stream/Collectors$$ExternalSyntheticLambda79;->f$0:Ljava/util/function/Function;
+
+    iget-object v1, p0, Ljava/util/stream/Collectors$$ExternalSyntheticLambda79;->f$1:Ljava/util/function/BiConsumer;
+
+    invoke-static {v0, v1, p1, p2}, Ljava/util/stream/Collectors;->lambda$flatMapping$15(Ljava/util/function/Function;Ljava/util/function/BiConsumer;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    return-void
+.end method

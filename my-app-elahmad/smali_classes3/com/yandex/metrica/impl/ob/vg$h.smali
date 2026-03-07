@@ -1,0 +1,61 @@
+.class Lcom/yandex/metrica/impl/ob/vg$h;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/yandex/metrica/impl/ob/vg;->a(Landroid/location/Location;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic a:Landroid/location/Location;
+
+.field final synthetic b:Lcom/yandex/metrica/impl/ob/vg;
+
+
+# direct methods
+.method public constructor <init>(Lcom/yandex/metrica/impl/ob/vg;Landroid/location/Location;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lcom/yandex/metrica/impl/ob/vg$h;->b:Lcom/yandex/metrica/impl/ob/vg;
+
+    iput-object p2, p0, Lcom/yandex/metrica/impl/ob/vg$h;->a:Landroid/location/Location;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .locals 2
+
+    iget-object v0, p0, Lcom/yandex/metrica/impl/ob/vg$h;->b:Lcom/yandex/metrica/impl/ob/vg;
+
+    invoke-virtual {v0}, Lcom/yandex/metrica/impl/ob/ng;->e()Lcom/yandex/metrica/impl/ob/tg;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lcom/yandex/metrica/impl/ob/vg$h;->a:Landroid/location/Location;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {v1}, Lcom/yandex/metrica/impl/ob/l3;->a(Landroid/location/Location;)V
+
+    return-void
+.end method

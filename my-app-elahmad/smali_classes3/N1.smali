@@ -1,0 +1,41 @@
+.class public final LN1;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public c:Z
+
+.field public final synthetic d:Lcom/google/android/exoplayer2/ui/AspectRatioFrameLayout;
+
+
+# direct methods
+.method public constructor <init>(Lcom/google/android/exoplayer2/ui/AspectRatioFrameLayout;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LN1;->d:Lcom/google/android/exoplayer2/ui/AspectRatioFrameLayout;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, LN1;->c:Z
+
+    sget v0, Lcom/google/android/exoplayer2/ui/AspectRatioFrameLayout;->f:I
+
+    iget-object v0, p0, LN1;->d:Lcom/google/android/exoplayer2/ui/AspectRatioFrameLayout;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    return-void
+.end method

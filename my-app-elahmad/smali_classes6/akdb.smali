@@ -1,0 +1,68 @@
+.class public final Lakdb;
+.super Lgggj;
+
+# interfaces
+.implements Lggey;
+
+
+# instance fields
+.field final synthetic a:Lcom/google/android/gms/chromesync/sync/SyncIntentOperation;
+
+
+# direct methods
+.method public constructor <init>(Lcom/google/android/gms/chromesync/sync/SyncIntentOperation;)V
+    .locals 0
+
+    iput-object p1, p0, Lakdb;->a:Lcom/google/android/gms/chromesync/sync/SyncIntentOperation;
+
+    const/4 p1, 0x0
+
+    invoke-direct {p0, p1}, Lgggj;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic a()Ljava/lang/Object;
+    .locals 1
+
+    invoke-static {}, Lajrg;->a()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    iget-object p0, p0, Lakdb;->a:Lcom/google/android/gms/chromesync/sync/SyncIntentOperation;
+
+    iget-object p0, p0, Lcom/google/android/gms/chromesync/sync/SyncIntentOperation;->e:Lgfxo;
+
+    if-nez p0, :cond_0
+
+    const-string p0, "syncManagerFactory"
+
+    invoke-static {p0}, Lgggi;->k(Ljava/lang/String;)V
+
+    const/4 p0, 0x0
+
+    :cond_0
+    check-cast p0, Lakdg;
+
+    invoke-virtual {p0}, Lakdg;->a()Lakdf;
+
+    move-result-object p0
+
+    goto :goto_0
+
+    :cond_1
+    sget-object p0, Lakdf;->b:Lxzm;
+
+    invoke-virtual {p0}, Lxzk;->b()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Lakdf;
+
+    :goto_0
+    return-object p0
+.end method

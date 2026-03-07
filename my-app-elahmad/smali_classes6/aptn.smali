@@ -1,0 +1,48 @@
+.class final Laptn;
+.super Lggee;
+
+
+# instance fields
+.field a:Ljava/lang/Object;
+
+.field synthetic b:Ljava/lang/Object;
+
+.field final synthetic c:Laptp;
+
+.field d:I
+
+
+# direct methods
+.method public constructor <init>(Laptp;Lggdk;)V
+    .locals 0
+
+    iput-object p1, p0, Laptn;->c:Laptp;
+
+    invoke-direct {p0, p2}, Lggee;-><init>(Lggdk;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final b(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    iput-object p1, p0, Laptn;->b:Ljava/lang/Object;
+
+    iget p1, p0, Laptn;->d:I
+
+    const/high16 v0, -0x80000000
+
+    or-int/2addr p1, v0
+
+    iput p1, p0, Laptn;->d:I
+
+    iget-object p1, p0, Laptn;->c:Laptp;
+
+    invoke-virtual {p1, p0}, Laptp;->b(Lggdk;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method

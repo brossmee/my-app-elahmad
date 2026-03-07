@@ -1,0 +1,92 @@
+.class Lcom/applovin/impl/sdk/e/r$c;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Ljava/util/concurrent/ThreadFactory;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/applovin/impl/sdk/e/r;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = "c"
+.end annotation
+
+
+# instance fields
+.field final synthetic a:Lcom/applovin/impl/sdk/e/r;
+
+.field private final b:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Lcom/applovin/impl/sdk/e/r;Ljava/lang/String;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/applovin/impl/sdk/e/r$c;->a:Lcom/applovin/impl/sdk/e/r;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p2, p0, Lcom/applovin/impl/sdk/e/r$c;->b:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public newThread(Ljava/lang/Runnable;)Ljava/lang/Thread;
+    .locals 2
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "AppLovinSdk:"
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v1, p0, Lcom/applovin/impl/sdk/e/r$c;->b:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    new-instance v1, Ljava/lang/Thread;
+
+    invoke-direct {v1, p1, v0}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
+
+    const/4 p1, 0x1
+
+    invoke-virtual {v1, p1}, Ljava/lang/Thread;->setDaemon(Z)V
+
+    iget-object p1, p0, Lcom/applovin/impl/sdk/e/r$c;->a:Lcom/applovin/impl/sdk/e/r;
+
+    invoke-static {p1}, Lcom/applovin/impl/sdk/e/r;->d(Lcom/applovin/impl/sdk/e/r;)Lcom/applovin/impl/sdk/o;
+
+    move-result-object p1
+
+    sget-object v0, Lcom/applovin/impl/sdk/c/b;->gE:Lcom/applovin/impl/sdk/c/b;
+
+    invoke-virtual {p1, v0}, Lcom/applovin/impl/sdk/o;->a(Lcom/applovin/impl/sdk/c/b;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/lang/Integer;
+
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+
+    move-result p1
+
+    invoke-virtual {v1, p1}, Ljava/lang/Thread;->setPriority(I)V
+
+    new-instance p1, Lcom/applovin/impl/sdk/e/r$c$1;
+
+    invoke-direct {p1, p0}, Lcom/applovin/impl/sdk/e/r$c$1;-><init>(Lcom/applovin/impl/sdk/e/r$c;)V
+
+    invoke-virtual {v1, p1}, Ljava/lang/Thread;->setUncaughtExceptionHandler(Ljava/lang/Thread$UncaughtExceptionHandler;)V
+
+    return-object v1
+.end method

@@ -1,0 +1,13 @@
+.class Landroidx/recyclerview/widget/ConcatAdapterController;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Landroidx/recyclerview/widget/NestedAdapterWrapper$Callback;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Landroidx/recyclerview/widget/ConcatAdapterController$WrapperAndLocalPosition;
+    }
+.end annotation

@@ -1,0 +1,33 @@
+.class public abstract Lajiy;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lajiv;
+.implements Ldbom$a;
+.implements Ldbpl$a;
+.implements Ldbqk;
+.implements Ldbrh;
+
+
+# annotations
+.annotation runtime Ldagger/Component;
+    modules = {
+        Ldbqv;,
+        Ldblj;,
+        Lajix;,
+        Lajja;,
+        Ldbqb;,
+        Ldboo;,
+        Ldbqf;
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

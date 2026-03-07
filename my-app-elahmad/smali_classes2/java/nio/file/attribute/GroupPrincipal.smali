@@ -1,0 +1,5 @@
+.class public interface abstract Ljava/nio/file/attribute/GroupPrincipal;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Ljava/nio/file/attribute/UserPrincipal;

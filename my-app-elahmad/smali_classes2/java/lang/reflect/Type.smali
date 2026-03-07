@@ -1,0 +1,14 @@
+.class public interface abstract Ljava/lang/reflect/Type;
+.super Ljava/lang/Object;
+
+
+# virtual methods
+.method public getTypeName()Ljava/lang/String;
+    .locals 1
+
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

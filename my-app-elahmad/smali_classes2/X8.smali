@@ -1,0 +1,38 @@
+.class public final LX8;
+.super LU8;
+
+
+# static fields
+.field public static final f:LX8;
+
+.field public static final g:Ljava/lang/String;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    new-instance v0, LX8;
+
+    sget-object v1, LN8;->e:LN8;
+
+    invoke-direct {v0, v1}, LU8;-><init>(LH8;)V
+
+    sput-object v0, LX8;->f:LX8;
+
+    const-string v0, "getColorRed"
+
+    sput-object v0, LX8;->g:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final c()Ljava/lang/String;
+    .locals 1
+
+    sget-object v0, LX8;->g:Ljava/lang/String;
+
+    return-object v0
+.end method

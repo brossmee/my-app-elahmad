@@ -1,0 +1,98 @@
+.class public Landroid/opengl/EGLExt;
+.super Ljava/lang/Object;
+
+
+# static fields
+.field public static final EGL_CONTEXT_FLAGS_KHR:I = 0x30fc
+
+.field public static final EGL_CONTEXT_MAJOR_VERSION_KHR:I = 0x3098
+
+.field public static final EGL_CONTEXT_MINOR_VERSION_KHR:I = 0x30fb
+
+.field public static final EGL_NO_NATIVE_FENCE_FD_ANDROID:I = -0x1
+
+.field public static final EGL_OPENGL_ES3_BIT_KHR:I = 0x40
+
+.field public static final EGL_RECORDABLE_ANDROID:I = 0x3142
+
+.field public static final EGL_SYNC_NATIVE_FENCE_ANDROID:I = 0x3144
+
+.field public static final EGL_SYNC_NATIVE_FENCE_FD_ANDROID:I = 0x3145
+
+.field public static final EGL_SYNC_NATIVE_FENCE_SIGNALED_ANDROID:I = 0x3146
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 0
+
+    invoke-static {}, Landroid/opengl/EGLExt;->_nativeClassInit()V
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method private static native _nativeClassInit()V
+.end method
+
+.method public static eglDupNativeFenceFDANDROID(Landroid/opengl/EGLDisplay;Landroid/opengl/EGLSync;)Landroid/hardware/SyncFence;
+    .locals 1
+
+    invoke-static {p0, p1}, Landroid/opengl/EGLExt;->eglDupNativeFenceFDANDROIDImpl(Landroid/opengl/EGLDisplay;Landroid/opengl/EGLSync;)I
+
+    move-result p0
+
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v0, "eglDupNativeFence returned "
+
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p1
+
+    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    const-string v0, "EGL"
+
+    invoke-static {v0, p1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+
+    if-ltz p0, :cond_0
+
+    invoke-static {p0}, Landroid/os/ParcelFileDescriptor;->adoptFd(I)Landroid/os/ParcelFileDescriptor;
+
+    move-result-object p0
+
+    invoke-static {p0}, Landroid/hardware/SyncFence;->create(Landroid/os/ParcelFileDescriptor;)Landroid/hardware/SyncFence;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_0
+    invoke-static {}, Landroid/hardware/SyncFence;->createEmpty()Landroid/hardware/SyncFence;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private static native eglDupNativeFenceFDANDROIDImpl(Landroid/opengl/EGLDisplay;Landroid/opengl/EGLSync;)I
+.end method
+
+.method public static native eglPresentationTimeANDROID(Landroid/opengl/EGLDisplay;Landroid/opengl/EGLSurface;J)Z
+.end method

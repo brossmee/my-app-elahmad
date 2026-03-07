@@ -1,0 +1,71 @@
+.class public final synthetic Lagyq;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic a:Lagzb;
+
+.field public final synthetic b:Lcom/google/android/gms/cast/CastDevice;
+
+.field public final synthetic c:J
+
+.field public final synthetic d:I
+
+.field public final synthetic e:Ljava/lang/String;
+
+.field public final synthetic f:Lagzl;
+
+.field public final synthetic g:Ljava/lang/String;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lagzb;Lcom/google/android/gms/cast/CastDevice;JILjava/lang/String;Lagzl;Ljava/lang/String;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lagyq;->a:Lagzb;
+
+    iput-object p2, p0, Lagyq;->b:Lcom/google/android/gms/cast/CastDevice;
+
+    iput-wide p3, p0, Lagyq;->c:J
+
+    iput p5, p0, Lagyq;->d:I
+
+    iput-object p6, p0, Lagyq;->e:Ljava/lang/String;
+
+    iput-object p7, p0, Lagyq;->f:Lagzl;
+
+    iput-object p8, p0, Lagyq;->g:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 9
+
+    iget-object v0, p0, Lagyq;->a:Lagzb;
+
+    iget-object v1, v0, Lagzb;->f:Lagzn;
+
+    iget-object v2, p0, Lagyq;->b:Lcom/google/android/gms/cast/CastDevice;
+
+    iget-wide v3, p0, Lagyq;->c:J
+
+    iget v5, p0, Lagyq;->d:I
+
+    iget-object v6, p0, Lagyq;->e:Ljava/lang/String;
+
+    iget-object v7, p0, Lagyq;->f:Lagzl;
+
+    iget-object v8, p0, Lagyq;->g:Ljava/lang/String;
+
+    invoke-virtual/range {v1 .. v8}, Lagzn;->c(Lcom/google/android/gms/cast/CastDevice;JILjava/lang/String;Lagzl;Ljava/lang/String;)V
+
+    return-void
+.end method

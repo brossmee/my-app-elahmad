@@ -1,0 +1,72 @@
+.class final Lcom/appnext/core/h$5;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/appnext/core/h;->d(Lcom/appnext/core/AppnextAd;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic B:Lcom/appnext/core/AppnextAd;
+
+.field final synthetic cM:Lcom/appnext/core/h;
+
+
+# direct methods
+.method public constructor <init>(Lcom/appnext/core/h;Lcom/appnext/core/AppnextAd;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/appnext/core/h$5;->cM:Lcom/appnext/core/h;
+
+    iput-object p2, p0, Lcom/appnext/core/h$5;->B:Lcom/appnext/core/AppnextAd;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 3
+
+    :try_start_0
+    iget-object v0, p0, Lcom/appnext/core/h$5;->cM:Lcom/appnext/core/h;
+
+    invoke-static {v0}, Lcom/appnext/core/h;->e(Lcom/appnext/core/h;)Landroid/content/Context;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lcom/appnext/core/h$5;->B:Lcom/appnext/core/AppnextAd;
+
+    invoke-virtual {v1}, Lcom/appnext/core/AppnextAd;->getImpressionURL()Ljava/lang/String;
+
+    move-result-object v1
+
+    const/4 v2, 0x0
+
+    invoke-static {v0, v1, v2}, Lcom/appnext/core/i;->a(Landroid/content/Context;Ljava/lang/String;Ljava/util/HashMap;)Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-void
+
+    :catchall_0
+    move-exception v0
+
+    const-string v1, "AppnextCK$adImpression"
+
+    invoke-static {v1, v0}, Lcom/appnext/base/a;->a(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    return-void
+.end method

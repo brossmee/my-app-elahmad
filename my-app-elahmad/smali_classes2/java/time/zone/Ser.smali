@@ -1,0 +1,429 @@
+.class final Ljava/time/zone/Ser;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Ljava/io/Externalizable;
+
+
+# static fields
+.field static final ZOT:B = 0x2t
+
+.field static final ZOTRULE:B = 0x3t
+
+.field static final ZRULES:B = 0x1t
+
+.field private static final serialVersionUID:J = -0x7b4f011483e5ac42L
+
+
+# instance fields
+.field private object:Ljava/lang/Object;
+
+.field private type:B
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method constructor <init>(BLjava/lang/Object;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-byte p1, p0, Ljava/time/zone/Ser;->type:B
+
+    iput-object p2, p0, Ljava/time/zone/Ser;->object:Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method static read(Ljava/io/DataInput;)Ljava/lang/Object;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;,
+            Ljava/lang/ClassNotFoundException;
+        }
+    .end annotation
+
+    invoke-interface {p0}, Ljava/io/DataInput;->readByte()B
+
+    move-result v0
+
+    invoke-static {v0, p0}, Ljava/time/zone/Ser;->readInternal(BLjava/io/DataInput;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method static readEpochSec(Ljava/io/DataInput;)J
+    .locals 4
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    invoke-interface {p0}, Ljava/io/DataInput;->readByte()B
+
+    move-result v0
+
+    const/16 v1, 0xff
+
+    and-int/2addr v0, v1
+
+    if-ne v0, v1, :cond_0
+
+    invoke-interface {p0}, Ljava/io/DataInput;->readLong()J
+
+    move-result-wide v0
+
+    return-wide v0
+
+    :cond_0
+    invoke-interface {p0}, Ljava/io/DataInput;->readByte()B
+
+    move-result v2
+
+    and-int/2addr v2, v1
+
+    invoke-interface {p0}, Ljava/io/DataInput;->readByte()B
+
+    move-result p0
+
+    and-int/2addr p0, v1
+
+    shl-int/lit8 v0, v0, 0x10
+
+    shl-int/lit8 v1, v2, 0x8
+
+    add-int/2addr v0, v1
+
+    add-int/2addr v0, p0
+
+    int-to-long v0, v0
+
+    const-wide/16 v2, 0x384
+
+    mul-long/2addr v0, v2
+
+    const-wide v2, 0x110bc5000L
+
+    sub-long/2addr v0, v2
+
+    return-wide v0
+.end method
+
+.method private static readInternal(BLjava/io/DataInput;)Ljava/lang/Object;
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;,
+            Ljava/lang/ClassNotFoundException;
+        }
+    .end annotation
+
+    packed-switch p0, :pswitch_data_0
+
+    new-instance p0, Ljava/io/StreamCorruptedException;
+
+    const-string p1, "Unknown serialized type"
+
+    invoke-direct {p0, p1}, Ljava/io/StreamCorruptedException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :pswitch_0
+    invoke-static {p1}, Ljava/time/zone/ZoneOffsetTransitionRule;->readExternal(Ljava/io/DataInput;)Ljava/time/zone/ZoneOffsetTransitionRule;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_1
+    invoke-static {p1}, Ljava/time/zone/ZoneOffsetTransition;->readExternal(Ljava/io/DataInput;)Ljava/time/zone/ZoneOffsetTransition;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_2
+    invoke-static {p1}, Ljava/time/zone/ZoneRules;->readExternal(Ljava/io/DataInput;)Ljava/time/zone/ZoneRules;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method static readOffset(Ljava/io/DataInput;)Ljava/time/ZoneOffset;
+    .locals 2
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    invoke-interface {p0}, Ljava/io/DataInput;->readByte()B
+
+    move-result v0
+
+    const/16 v1, 0x7f
+
+    if-ne v0, v1, :cond_0
+
+    invoke-interface {p0}, Ljava/io/DataInput;->readInt()I
+
+    move-result p0
+
+    invoke-static {p0}, Ljava/time/ZoneOffset;->ofTotalSeconds(I)Ljava/time/ZoneOffset;
+
+    move-result-object p0
+
+    goto :goto_0
+
+    :cond_0
+    mul-int/lit16 v0, v0, 0x384
+
+    invoke-static {v0}, Ljava/time/ZoneOffset;->ofTotalSeconds(I)Ljava/time/ZoneOffset;
+
+    move-result-object p0
+
+    :goto_0
+    return-object p0
+.end method
+
+.method private readResolve()Ljava/lang/Object;
+    .locals 1
+
+    iget-object v0, p0, Ljava/time/zone/Ser;->object:Ljava/lang/Object;
+
+    return-object v0
+.end method
+
+.method static write(Ljava/lang/Object;Ljava/io/DataOutput;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    const/4 v0, 0x1
+
+    invoke-static {v0, p0, p1}, Ljava/time/zone/Ser;->writeInternal(BLjava/lang/Object;Ljava/io/DataOutput;)V
+
+    return-void
+.end method
+
+.method static writeEpochSec(JLjava/io/DataOutput;)V
+    .locals 8
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    const-wide v0, -0x110bc5000L
+
+    cmp-long v0, p0, v0
+
+    const/16 v1, 0xff
+
+    if-ltz v0, :cond_0
+
+    const-wide v2, 0x26cb5db00L
+
+    cmp-long v0, p0, v2
+
+    if-gez v0, :cond_0
+
+    const-wide/16 v2, 0x384
+
+    rem-long v4, p0, v2
+
+    const-wide/16 v6, 0x0
+
+    cmp-long v0, v4, v6
+
+    if-nez v0, :cond_0
+
+    const-wide v4, 0x110bc5000L
+
+    add-long/2addr p0, v4
+
+    div-long/2addr p0, v2
+
+    long-to-int p0, p0
+
+    ushr-int/lit8 p1, p0, 0x10
+
+    and-int/2addr p1, v1
+
+    invoke-interface {p2, p1}, Ljava/io/DataOutput;->writeByte(I)V
+
+    ushr-int/lit8 p1, p0, 0x8
+
+    and-int/2addr p1, v1
+
+    invoke-interface {p2, p1}, Ljava/io/DataOutput;->writeByte(I)V
+
+    and-int/2addr p0, v1
+
+    invoke-interface {p2, p0}, Ljava/io/DataOutput;->writeByte(I)V
+
+    goto :goto_0
+
+    :cond_0
+    invoke-interface {p2, v1}, Ljava/io/DataOutput;->writeByte(I)V
+
+    invoke-interface {p2, p0, p1}, Ljava/io/DataOutput;->writeLong(J)V
+
+    :goto_0
+    return-void
+.end method
+
+.method private static writeInternal(BLjava/lang/Object;Ljava/io/DataOutput;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    invoke-interface {p2, p0}, Ljava/io/DataOutput;->writeByte(I)V
+
+    packed-switch p0, :pswitch_data_0
+
+    new-instance p0, Ljava/io/InvalidClassException;
+
+    const-string p1, "Unknown serialized type"
+
+    invoke-direct {p0, p1}, Ljava/io/InvalidClassException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :pswitch_0
+    check-cast p1, Ljava/time/zone/ZoneOffsetTransitionRule;
+
+    invoke-virtual {p1, p2}, Ljava/time/zone/ZoneOffsetTransitionRule;->writeExternal(Ljava/io/DataOutput;)V
+
+    goto :goto_0
+
+    :pswitch_1
+    check-cast p1, Ljava/time/zone/ZoneOffsetTransition;
+
+    invoke-virtual {p1, p2}, Ljava/time/zone/ZoneOffsetTransition;->writeExternal(Ljava/io/DataOutput;)V
+
+    goto :goto_0
+
+    :pswitch_2
+    check-cast p1, Ljava/time/zone/ZoneRules;
+
+    invoke-virtual {p1, p2}, Ljava/time/zone/ZoneRules;->writeExternal(Ljava/io/DataOutput;)V
+
+    nop
+
+    :goto_0
+    return-void
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method static writeOffset(Ljava/time/ZoneOffset;Ljava/io/DataOutput;)V
+    .locals 2
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    invoke-virtual {p0}, Ljava/time/ZoneOffset;->getTotalSeconds()I
+
+    move-result p0
+
+    rem-int/lit16 v0, p0, 0x384
+
+    const/16 v1, 0x7f
+
+    if-nez v0, :cond_0
+
+    div-int/lit16 v0, p0, 0x384
+
+    goto :goto_0
+
+    :cond_0
+    move v0, v1
+
+    :goto_0
+    invoke-interface {p1, v0}, Ljava/io/DataOutput;->writeByte(I)V
+
+    if-ne v0, v1, :cond_1
+
+    invoke-interface {p1, p0}, Ljava/io/DataOutput;->writeInt(I)V
+
+    :cond_1
+    return-void
+.end method
+
+
+# virtual methods
+.method public readExternal(Ljava/io/ObjectInput;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;,
+            Ljava/lang/ClassNotFoundException;
+        }
+    .end annotation
+
+    invoke-interface {p1}, Ljava/io/ObjectInput;->readByte()B
+
+    move-result v0
+
+    iput-byte v0, p0, Ljava/time/zone/Ser;->type:B
+
+    invoke-static {v0, p1}, Ljava/time/zone/Ser;->readInternal(BLjava/io/DataInput;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ljava/time/zone/Ser;->object:Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public writeExternal(Ljava/io/ObjectOutput;)V
+    .locals 2
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    iget-byte v0, p0, Ljava/time/zone/Ser;->type:B
+
+    iget-object v1, p0, Ljava/time/zone/Ser;->object:Ljava/lang/Object;
+
+    invoke-static {v0, v1, p1}, Ljava/time/zone/Ser;->writeInternal(BLjava/lang/Object;Ljava/io/DataOutput;)V
+
+    return-void
+.end method
